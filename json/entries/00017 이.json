@@ -14,10 +14,10 @@
       "sentences": [
         {
           "text": "사람이 있어.",
-          "en": "There's someone here.",
+          "en": "Someone's there.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "사람이 있어 has no word for 'here', so 'There's someone here.' adds meaning; better 'There's someone (there).' or 'Someone's there.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "안에 사람이 있어?",

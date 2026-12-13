@@ -63,11 +63,11 @@
           "grammar_notes": []
         },
         {
-          "text": "안이에요?",
-          "en": "Is it inside?",
+          "text": "저는 서울 사람이에요.",
+          "en": "I'm from Seoul.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "안이에요? ('Is it inside?') sounds odd on its own; natives would say 안에 있어요?, so consider replacing it with a more natural copula example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         }
       ]
     }
