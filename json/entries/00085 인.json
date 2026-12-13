@@ -35,24 +35,24 @@
         },
         {
           "text": "오늘이 무슨 날인 거예요?",
-          "en": "What's the occasion today?",
+          "en": "So what's the big occasion today?",
           "register": "polite",
           "grammar_notes": [],
-          "review": "오늘이 무슨 날인 거예요? is a roundabout way to ask about the occasion; the everyday question is 오늘 무슨 날이에요?. It only works with an insistent or puzzled nuance, which the translation doesn't convey."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
-          "text": "그 사람이 내 친구인 건 정말이야.",
-          "en": "It's true that he's my friend.",
+          "text": "민수가 지수 친구인 거 정말이야?",
+          "en": "Is it true that Minsu is Jisu's friend?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "그 사람이 내 친구인 건 정말이야 is awkward; natives would say 그 사람 정말 내 친구야 or use 사실이야 rather than 정말이야 after a nominalized clause."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
-          "text": "내 친구인 지수야.",
-          "en": "This is Jisu, my friend.",
+          "text": "지수는 엄마가 제주 사람인 친구야.",
+          "en": "Jisu is the friend whose mom is from Jeju.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "When introducing someone, natives say 내 친구 지수야 (simple apposition). 내 친구인 지수야 sounds stilted, as if separating this Jisu from another one. Consider replacing it with a more natural 인 example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "왜 오늘인 거야?",

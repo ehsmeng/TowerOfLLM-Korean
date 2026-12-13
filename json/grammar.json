@@ -1949,10 +1949,10 @@
           "register": "polite"
         },
         {
-          "text": "내 친구인 지수야.",
-          "en": "This is Jisu, my friend.",
+          "text": "엄마가 제주 사람인 친구가 있어.",
+          "en": "I have a friend whose mom is from Jeju.",
           "register": "casual",
-          "review": "내 친구인 지수야 is an unidiomatic introduction (natural: 내 친구 지수야), so it is a poor model example for 인. Use a clearer case such as 엄마가 제주 사람인 친구가 있어."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "그냥 친구인 거야.",
