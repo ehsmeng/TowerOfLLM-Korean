@@ -52,10 +52,10 @@
         },
         {
           "text": "내 거 어디 있어?",
-          "en": "Where's my stuff?",
+          "en": "Where's mine?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "내 거 means 'mine / my thing', not a collective 'my stuff'; 'Where's mine?' or 'Where's my thing?' better reflects the Korean."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "엄마 거 여기 있어.",
