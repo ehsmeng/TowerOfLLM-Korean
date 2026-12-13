@@ -60,8 +60,7 @@
           "text": "좀 더요.",
           "en": "A little more, please.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 더요 (suggests 떠요 / 터요 / 다요)."
+          "grammar_notes": []
         },
         {
           "text": "오늘은 일이 더 있어요.",

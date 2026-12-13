@@ -29,17 +29,16 @@
         },
         {
           "text": "제가 민수예요.",
-          "en": "I'm Minsu.",
+          "en": "I'm Minsu. (That's me.)",
           "register": "polite",
           "grammar_notes": [],
-          "review": "제가 민수예요 with subject 가 means 'I'm the one who is Minsu' (e.g., answering 'Who's Minsu?'), not a plain self-introduction, which would be 저는 민수예요; translate it as \"I'm Minsu (the one you're looking for).\" or similar so learners see the nuance."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "왜 제가요?",
           "en": "Why me?",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 제가요 (suggests 재가요 / 젠가요 / 자가요)."
+          "grammar_notes": []
         },
         {
           "text": "제가 한 말이에요.",
@@ -63,8 +62,7 @@
           "text": "제가요?",
           "en": "Me?",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 제가요 (suggests 재가요 / 젠가요 / 자가요)."
+          "grammar_notes": []
         }
       ]
     }

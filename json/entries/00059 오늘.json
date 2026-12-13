@@ -66,8 +66,7 @@
           "text": "오늘요?",
           "en": "Today?",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 오늘요 (suggests 오늘이 / 오늘에 / 오늘의)."
+          "grammar_notes": []
         }
       ]
     }
