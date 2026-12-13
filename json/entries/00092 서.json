@@ -78,14 +78,6 @@
       ]
     },
     {
-      "gloss": "and then, so, because (verb connector -아서 / -어서)",
-      "base": "-아서",
-      "pos": "SCONJ",
-      "morph": "connective ending",
-      "sentences": [],
-      "notes": "REVIEW warning: The meaning '-아서/-어서 connector' has no example sentences at all, so the learner never sees it; add an ahead sentence (e.g. 여기 와서 봐.) or drop the meaning."
-    },
-    {
       "gloss": "stand (casual command)",
       "base": "서다",
       "pos": "VERB",
