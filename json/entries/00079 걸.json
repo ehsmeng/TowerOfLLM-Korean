@@ -23,10 +23,10 @@
         },
         {
           "text": "엄마가 한 걸 봐.",
-          "en": "Look at what Mom made.",
+          "en": "Look at what Mom did.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "'엄마가 한 걸 봐' literally means 'Look at what Mom did'; 'made' is only one possible reading in a cooking context and may mislead learners about 하다. Suggest 'Look at what Mom did.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "여기 있는 걸 봐.",

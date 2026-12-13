@@ -49,11 +49,11 @@
           "grammar_notes": []
         },
         {
-          "text": "엄마가 한 전은 정말 좋아.",
-          "en": "The jeon Mom made is really good.",
+          "text": "엄마가 한 건 정말 좋아.",
+          "en": "What Mom made is really good.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "'엄마가 한 전은 정말 좋아' sneaks in 전 meaning 'jeon (pancake)', a homograph of the taught 전 (= 저는), and '한 전' is unnatural (jeon is 부친다, not 한다). Learners will read 전 as 'I'. Replace it, e.g. '엄마가 한 건 정말 좋아.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "정말 그 사람이에요?",

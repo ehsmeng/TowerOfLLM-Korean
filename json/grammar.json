@@ -1808,9 +1808,9 @@
         },
         {
           "text": "엄마가 한 걸 봐.",
-          "en": "Look at what Mom made.",
+          "en": "Look at what Mom did.",
           "register": "casual",
-          "review": "Same example as order 79, sentence 1: 'Look at what Mom made' over-translates 한; suggest 'Look at what Mom did.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "여기 있는 걸 봐.",
