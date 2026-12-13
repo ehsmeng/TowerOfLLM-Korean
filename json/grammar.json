@@ -1355,9 +1355,9 @@
       "examples": [
         {
           "text": "엄마는 잘 있어?",
-          "en": "Is your mom doing well?",
+          "en": "Is Mom doing well?",
           "register": "casual",
-          "review": "Same as the entry sentence: 'Is your mom doing well?' implies asking about someone else's mother, which would need 계셔; use 'Is Mom doing well?' in both the explanation and the example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "다 잘 있어요.",

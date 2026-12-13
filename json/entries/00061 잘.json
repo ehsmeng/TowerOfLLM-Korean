@@ -14,12 +14,12 @@
       "sentences": [
         {
           "text": "엄마는 잘 있어?",
-          "en": "Is your mom doing well?",
+          "en": "Is Mom doing well?",
           "register": "casual",
           "grammar_notes": [
             "adverb.jal"
           ],
-          "review": "Asking about the listener's mother with plain 있어 sounds disrespectful (one would say 어머니는 잘 계셔?); the sentence works only between family members asking about their own mom, so translate it as 'Is Mom doing well?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "잘 있어.",

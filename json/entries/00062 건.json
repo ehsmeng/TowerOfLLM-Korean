@@ -53,10 +53,10 @@
         },
         {
           "text": "엄마가 한 건 다 좋아.",
-          "en": "I like everything Mom makes.",
+          "en": "I like everything Mom made.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "한 is the past modifier, so 엄마가 한 건 다 좋아 means 'I like everything Mom made'; the habitual 'makes' would be 하는; suggest 'I like everything Mom made/has made.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "친구 건 집에 있어요.",
