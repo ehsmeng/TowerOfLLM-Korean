@@ -33,10 +33,10 @@
         },
         {
           "text": "뭐가 좋아?",
-          "en": "Which one is better?",
+          "en": "What's good?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "뭐가 좋아? means 'What's good? / What do you like?', not a comparison; 'Which one is better?' needs 뭐가 더 좋아? or 어느 게 좋아?. Suggest 'What's good?' or 'What do you like?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         }
       ]
     },
@@ -68,10 +68,10 @@
         },
         {
           "text": "친구가 좋아.",
-          "en": "I love my friends.",
+          "en": "I like my friend.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "친구가 좋아 is 'I like my friend(s)', not 'love', and nothing marks it as plural; also ambiguous with 'My friend is nice'. Suggest 'I like my friend.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "이 집 좋아?",

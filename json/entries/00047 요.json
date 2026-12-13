@@ -36,8 +36,7 @@
           "text": "저도요.",
           "en": "Me too.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 저도요 (suggests 전도요 / 정도요 / 절도요)."
+          "grammar_notes": []
         },
         {
           "text": "여기요!",
@@ -49,8 +48,7 @@
           "text": "집에요.",
           "en": "At home.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 집에요 (suggests 집네요 / 짚네요 / 지에요)."
+          "grammar_notes": []
         },
         {
           "text": "민수요? 집에 있어요.",

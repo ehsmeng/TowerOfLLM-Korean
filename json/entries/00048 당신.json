@@ -46,10 +46,10 @@
         },
         {
           "text": "나는 당신이 좋아.",
-          "en": "I love you, dear.",
+          "en": "I'm fond of you, dear.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "나는 당신이 좋아 is 'I like you, dear' (fond of); rendering it as 'I love you' blurs the 좋아 = like point that entry 46 teaches (사랑해 is 'I love you'). Suggest 'I like you, dear.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         }
       ]
     },
