@@ -45,11 +45,11 @@
           "grammar_notes": []
         },
         {
-          "text": "너의 집은 어디야?",
-          "en": "Where's your house?",
+          "text": "현우의 집은 어디야?",
+          "en": "Where's Hyunwoo's house?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "너의 집 sounds bookish or lyric-like in casual speech; natives say 네 집 (often pronounced 니 집) or just 너 집, so this is a poor model of everyday 의 use. Consider replacing it with a noun + 의 example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         }
       ]
     }
