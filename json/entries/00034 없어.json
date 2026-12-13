@@ -10,7 +10,7 @@
     {
       "gloss": "there isn't; is not (somewhere)",
       "base": "없다",
-      "pos": "VERB",
+      "pos": "ADJ",
       "morph": "present, casual (반말)",
       "sentences": [
         {
@@ -64,7 +64,7 @@
           "grammar_notes": []
         }
       ],
-      "notes": "REVIEW warning: 없다 is classed as an adjective (형용사) in standard Korean dictionaries and is usually tagged ADJ, not VERB; suggest pos ADJ for both meanings (and check that it matches how 있다 is tagged)."
+      "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
     },
     {
       "gloss": "not have",
