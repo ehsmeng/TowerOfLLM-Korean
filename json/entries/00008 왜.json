@@ -56,11 +56,11 @@
       "pos": "INTJ",
       "sentences": [
         {
-          "text": "유나야, 왜?",
-          "en": "Yuna, what is it?",
+          "text": "왜, 유나야?",
+          "en": "What is it, Yuna?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "As a reply to being called, 유나야, 왜? is a bit odd and can be read as 'Yuna, why?'. A reply would more naturally be 왜? or 응, 왜?, and 왜, 유나야? also works."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-13)"
         },
         {
           "text": "왜? 뭐야?",
