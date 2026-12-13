@@ -17,8 +17,7 @@
           "text": "지금 하는 게 뭐야?",
           "en": "What are you doing right now?",
           "register": "casual",
-          "grammar_notes": [],
-          "review": "지금 하는 게 뭐야? already shows the -는 게 (-는 거 + 이) construction, but the nominalizer.neun_geo note is only attached to sentence 6; move the note to the first sentence that shows it."
+          "grammar_notes": []
         },
         {
           "text": "무슨 일 하는 사람이야?",
