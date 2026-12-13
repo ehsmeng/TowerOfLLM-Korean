@@ -6,12 +6,13 @@ audio file. Every sentence uses only words you have already met (an "n+1"
 course), so you can read and listen from the first page. Both casual and
 polite Korean are taught, and every sentence says which one it is.
 
-> **Status: in progress.** So far this repo holds the word list
-> ([`json/words.json`](json/words.json)): 5,000 ranked forms in learning
-> order. The first book covers 100 words; its entries, audio and PDF follow.
+> **Status: in progress.** The first 100 words have their entries and book;
+> audio follows. This is a proof of concept; a 1,000-word book may follow. The
+> word list ([`json/words.json`](json/words.json)) already ranks 5,000 forms
+> in learning order.
 
-- **Book:** `first 100 korean words.pdf` — the course as one printable PDF
-  (not yet built).
+- **Book:** `first 100 korean words.pdf` — the course as one printable PDF,
+  with a romanization for every word and polite sentences marked.
 - **Audio:** `audio/` — one mp3 per word: the word, then each example
   sentence in Korean followed by its English translation (not yet built).
 - **Data:** [`json/`](json) — the same content as structured JSON, for apps,
