@@ -50,14 +50,6 @@
           "notes": "contributor's English: Speak up. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
-          "text": "서울 말로 해.",
-          "en": "Say it in the Seoul way of speaking.",
-          "register": "casual",
-          "grammar_notes": [],
-          "review": "서울말 (the Seoul way of speaking) is one word in the dictionary, so it is written without a space: 서울말로 해.",
-          "notes": "contributor's English: Say it the Seoul way. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
-        },
-        {
           "text": "말로 해.",
           "en": "Use your words.",
           "register": "casual",

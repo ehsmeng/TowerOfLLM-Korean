@@ -92,14 +92,6 @@
           "notes": "contributor's English: I'm from Seoul. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
-          "text": "서울 말이다.",
-          "en": "It's the Seoul way of speaking.",
-          "register": "casual",
-          "grammar_notes": [],
-          "review": "서울말 ('Seoul speech') is one word in standard spelling, so it is written without a space: 서울말이다.",
-          "notes": "contributor's English: It's the Seoul way of speaking. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
-        },
-        {
           "text": "내가 한 말이다.",
           "en": "Those are my words.",
           "register": "casual",

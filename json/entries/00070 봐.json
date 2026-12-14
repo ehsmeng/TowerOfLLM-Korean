@@ -116,14 +116,6 @@
           "notes": "contributor's English: Try doing the work. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
-          "text": "서울 말을 해 봐.",
-          "en": "Try speaking the Seoul way.",
-          "register": "casual",
-          "grammar_notes": [],
-          "review": "서울말 ('Seoul speech') is one word in standard spelling, so it is written without a space: 서울말을 해 봐.",
-          "notes": "contributor's English: Try speaking the Seoul way. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
-        },
-        {
           "text": "서울에 가 봐.",
           "en": "Go to Seoul and see.",
           "register": "casual",
