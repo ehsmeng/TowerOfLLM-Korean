@@ -41,6 +41,20 @@
           "en": "I'm not telling.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "말을 해.",
+          "en": "Say something.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Speak up. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "말로 해.",
+          "en": "Use your words.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Use your words. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     },

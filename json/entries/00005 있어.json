@@ -99,6 +99,13 @@
           "en": "Hyunwoo, stay here.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "부산에 있어.",
+          "en": "Stay in Busan.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Stay in Busan. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }

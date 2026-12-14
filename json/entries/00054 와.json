@@ -62,6 +62,27 @@
           "en": "Only one person is coming.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "서울에 와!",
+          "en": "Come to Seoul!",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Come to Seoul! | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "집에 와.",
+          "en": "Come home.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Come home. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "이 집으로 와.",
+          "en": "Come to this house.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Come to this house. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     },

@@ -75,6 +75,13 @@
           "en": "I'm Mina.",
           "register": "polite",
           "grammar_notes": []
+        },
+        {
+          "text": "나는?",
+          "en": "What about me?",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: What about me? | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }

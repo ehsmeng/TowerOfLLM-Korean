@@ -62,6 +62,125 @@
           "en": "My friend Hyeonu is from Busan.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "사람이다.",
+          "en": "It's a person.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It's a person. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "서울이다.",
+          "en": "This is Seoul.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: This is Seoul. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "사람은 사람이다.",
+          "en": "People are people.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: People are people. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "나는 서울 사람이다.",
+          "en": "I'm from Seoul.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: I'm from Seoul. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "내가 한 말이다.",
+          "en": "Those are my words.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Those are my words. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "지수가 한 것이다.",
+          "en": "Jisu is the one who did it.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It was Jisu who did it. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "일이 있는 것이다.",
+          "en": "The thing is, I have work to do.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: The thing is, I have work to do. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "민수의 집이다.",
+          "en": "It's Minsu's house.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It's Minsu's house. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "내 것이다.",
+          "en": "It's mine.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It's mine. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "내가 할 것이다.",
+          "en": "I'll do it.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: I'll do it. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "나와 민수는 서울 사람이다.",
+          "en": "Minsu and I are from Seoul.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Minsu and I are from Seoul. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "이 집은 내 집이다.",
+          "en": "This house is mine.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: This house is mine. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "이 말은 지수가 한 말이다.",
+          "en": "These are Jisu's words.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Jisu is the one who said this. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "나나 민수가 할 것이다.",
+          "en": "Either Minsu or I will do it.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Either Minsu or I will do it. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "그 사람들은 다 서울 사람이다.",
+          "en": "They're all from Seoul.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: They are all from Seoul. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "지수는 서울 사람이다. 미나는?",
+          "en": "Jisu is from Seoul. And Mina?",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Jisu is from Seoul. And Mina? | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "민수가 서울 사람이다.",
+          "en": "It's Minsu who's from Seoul.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It's Minsu who is from Seoul. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }

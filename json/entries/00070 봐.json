@@ -60,6 +60,13 @@
           "en": "See, I can do it too.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "봐!",
+          "en": "Look!",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Look! | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     },
@@ -100,6 +107,41 @@
           "en": "Hang on a sec.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "일을 해 봐.",
+          "en": "Try doing the work.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Try doing the work. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "서울에 가 봐.",
+          "en": "Go to Seoul and see.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Go to Seoul and see. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "이 말을 해 봐.",
+          "en": "Try saying this.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Try saying this. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "그 사람이 한 말을 해 봐.",
+          "en": "Tell me what that person said.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Tell me what that man said. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
+        },
+        {
+          "text": "그 집에 가 봐.",
+          "en": "Go to that house and see.",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Go to that house and see. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }
