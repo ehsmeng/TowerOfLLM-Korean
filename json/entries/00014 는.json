@@ -78,10 +78,10 @@
         },
         {
           "text": "나는?",
-          "en": "(translation pending review)",
+          "en": "What about me?",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: What about me?"
+          "notes": "contributor's English: What about me? | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }

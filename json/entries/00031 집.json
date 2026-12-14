@@ -76,24 +76,24 @@
         },
         {
           "text": "집에 있어.",
-          "en": "(translation pending review)",
+          "en": "Stay at home.",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: Stay at home."
+          "notes": "contributor's English: Stay at home. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
           "text": "집에나 가.",
-          "en": "(translation pending review)",
+          "en": "Just go home already.",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: Just go home."
+          "notes": "contributor's English: Just go home. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
           "text": "집에 있어요.",
-          "en": "(translation pending review)",
+          "en": "He's at home.",
           "register": "polite",
           "grammar_notes": [],
-          "notes": "contributor's English: He's at home."
+          "notes": "contributor's English: He's at home. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }

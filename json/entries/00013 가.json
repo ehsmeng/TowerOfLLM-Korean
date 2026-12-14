@@ -49,13 +49,6 @@
           "en": "Is Minsu there?",
           "register": "casual",
           "grammar_notes": []
-        },
-        {
-          "text": "서울에 가!",
-          "en": "(translation pending review)",
-          "register": "casual",
-          "grammar_notes": [],
-          "notes": "contributor's English: Go to Seoul!"
         }
       ]
     },
@@ -102,6 +95,13 @@
           "en": "You're going? Why?",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "서울에 가!",
+          "en": "Go to Seoul!",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Go to Seoul! | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }

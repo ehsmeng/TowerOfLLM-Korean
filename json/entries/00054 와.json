@@ -65,24 +65,24 @@
         },
         {
           "text": "서울에 와!",
-          "en": "(translation pending review)",
+          "en": "Come to Seoul!",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: Come to Seoul!"
+          "notes": "contributor's English: Come to Seoul! | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
           "text": "집에 와.",
-          "en": "(translation pending review)",
+          "en": "Come home.",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: Come home."
+          "notes": "contributor's English: Come home. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
           "text": "이 집으로 와.",
-          "en": "(translation pending review)",
+          "en": "Come to this house.",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: Come to this house."
+          "notes": "contributor's English: Come to this house. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     },

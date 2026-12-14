@@ -46,31 +46,31 @@
         },
         {
           "text": "사람!",
-          "en": "(translation pending review)",
+          "en": "Someone's there!",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: Someone's there!"
+          "notes": "contributor's English: Someone's there! | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
           "text": "서울 사람.",
-          "en": "(translation pending review)",
+          "en": "Someone from Seoul.",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: Someone from Seoul."
+          "notes": "contributor's English: Someone from Seoul. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
           "text": "서울 사람?",
-          "en": "(translation pending review)",
+          "en": "Someone from Seoul?",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: Someone from Seoul?"
+          "notes": "contributor's English: Someone from Seoul? | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         },
         {
           "text": "서울 사람, 부산 사람.",
-          "en": "(translation pending review)",
+          "en": "People from Seoul, people from Busan.",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: People from Seoul, people from Busan."
+          "notes": "contributor's English: People from Seoul, people from Busan. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }

@@ -65,10 +65,10 @@
         },
         {
           "text": "저는 서울 사람입니다.",
-          "en": "(translation pending review)",
+          "en": "I'm from Seoul.",
           "register": "polite",
           "grammar_notes": [],
-          "notes": "contributor's English: I am from Seoul."
+          "notes": "contributor's English: I am from Seoul. | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }

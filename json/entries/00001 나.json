@@ -20,10 +20,10 @@
         },
         {
           "text": "나!",
-          "en": "(translation pending review)",
+          "en": "Me!",
           "register": "casual",
           "grammar_notes": [],
-          "notes": "contributor's English: Me!"
+          "notes": "contributor's English: Me! | reviewed by claude-opus-5-5 (tools/contrib.py, 2026-12-14)"
         }
       ]
     }
