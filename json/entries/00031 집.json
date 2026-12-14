@@ -73,6 +73,27 @@
           "en": "Where do you live?",
           "register": "polite",
           "grammar_notes": []
+        },
+        {
+          "text": "집에 있어.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Stay at home."
+        },
+        {
+          "text": "집에나 가.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Just go home."
+        },
+        {
+          "text": "집에 있어요.",
+          "en": "(translation pending review)",
+          "register": "polite",
+          "grammar_notes": [],
+          "notes": "contributor's English: He's at home."
         }
       ]
     }

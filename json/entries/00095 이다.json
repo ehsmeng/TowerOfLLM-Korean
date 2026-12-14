@@ -62,6 +62,132 @@
           "en": "My friend Hyeonu is from Busan.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "사람이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It's a person."
+        },
+        {
+          "text": "서울이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: This is Seoul."
+        },
+        {
+          "text": "사람은 사람이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: People are people."
+        },
+        {
+          "text": "나는 서울 사람이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: I'm from Seoul."
+        },
+        {
+          "text": "서울 말이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It's the Seoul way of speaking."
+        },
+        {
+          "text": "내가 한 말이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Those are my words."
+        },
+        {
+          "text": "지수가 한 것이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It was Jisu who did it."
+        },
+        {
+          "text": "일이 있는 것이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: The thing is, I have work to do."
+        },
+        {
+          "text": "민수의 집이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It's Minsu's house."
+        },
+        {
+          "text": "내 것이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It's mine."
+        },
+        {
+          "text": "내가 할 것이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: I'll do it."
+        },
+        {
+          "text": "나와 민수는 서울 사람이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Minsu and I are from Seoul."
+        },
+        {
+          "text": "이 집은 내 집이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: This house is mine."
+        },
+        {
+          "text": "이 말은 지수가 한 말이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Jisu is the one who said this."
+        },
+        {
+          "text": "나나 민수가 할 것이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Either Minsu or I will do it."
+        },
+        {
+          "text": "그 사람들은 다 서울 사람이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: They are all from Seoul."
+        },
+        {
+          "text": "지수는 서울 사람이다. 미나는?",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Jisu is from Seoul. And Mina?"
+        },
+        {
+          "text": "민수가 서울 사람이다.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: It's Minsu who is from Seoul."
         }
       ]
     }

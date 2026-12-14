@@ -75,6 +75,13 @@
           "en": "I'm Mina.",
           "register": "polite",
           "grammar_notes": []
+        },
+        {
+          "text": "나는?",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: What about me?"
         }
       ]
     }

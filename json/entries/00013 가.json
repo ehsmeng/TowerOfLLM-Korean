@@ -49,6 +49,13 @@
           "en": "Is Minsu there?",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "서울에 가!",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Go to Seoul!"
         }
       ]
     },

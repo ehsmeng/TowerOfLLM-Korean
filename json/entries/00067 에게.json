@@ -55,6 +55,13 @@
           "en": "We have more to do.",
           "register": "polite",
           "grammar_notes": []
+        },
+        {
+          "text": "그 말을 지수에게 해.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Tell Jisu that."
         }
       ]
     }

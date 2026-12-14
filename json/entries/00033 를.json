@@ -41,6 +41,13 @@
           "en": "Where are we going?",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "나를?",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Me? (you mean me?)"
         }
       ]
     }

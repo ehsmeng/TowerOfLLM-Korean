@@ -53,6 +53,27 @@
           "en": "Jisu has work in Seoul.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "일?",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Work?"
+        },
+        {
+          "text": "일을 해.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Do your work."
+        },
+        {
+          "text": "일이 있어요.",
+          "en": "(translation pending review)",
+          "register": "polite",
+          "grammar_notes": [],
+          "notes": "contributor's English: I have work."
         }
       ]
     },

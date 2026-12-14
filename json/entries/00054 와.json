@@ -62,6 +62,27 @@
           "en": "Only one person is coming.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "서울에 와!",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Come to Seoul!"
+        },
+        {
+          "text": "집에 와.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Come home."
+        },
+        {
+          "text": "이 집으로 와.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Come to this house."
         }
       ]
     },

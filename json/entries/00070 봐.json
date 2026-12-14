@@ -60,6 +60,55 @@
           "en": "See, I can do it too.",
           "register": "casual",
           "grammar_notes": []
+        },
+        {
+          "text": "봐!",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Look!"
+        },
+        {
+          "text": "일을 해 봐.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Try doing the work."
+        },
+        {
+          "text": "서울 말을 해 봐.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Try speaking the Seoul way."
+        },
+        {
+          "text": "서울에 가 봐.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Go to Seoul and see."
+        },
+        {
+          "text": "이 말을 해 봐.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Try saying this."
+        },
+        {
+          "text": "그 사람이 한 말을 해 봐.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Tell me what that man said."
+        },
+        {
+          "text": "그 집에 가 봐.",
+          "en": "(translation pending review)",
+          "register": "casual",
+          "grammar_notes": [],
+          "notes": "contributor's English: Go to that house and see."
         }
       ]
     },
