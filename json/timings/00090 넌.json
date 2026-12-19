@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 90,
+ "audio": "00090 넌.mp3",
+ "audio_sha256": "9e0d7612b56d12de039dabcfbdd4301e620f973359945e708e87b7bec6d2d19c",
+ "duration": 38.076,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.621},
+  {"kind": "target", "sentence": 0, "start": 2.378, "end": 3.09},
+  {"kind": "en", "sentence": 0, "start": 3.809, "end": 4.537},
+  {"kind": "target", "sentence": 1, "start": 5.648, "end": 6.568},
+  {"kind": "en", "sentence": 1, "start": 7.157, "end": 7.734},
+  {"kind": "target", "sentence": 2, "start": 8.831, "end": 10.45},
+  {"kind": "en", "sentence": 2, "start": 11.005, "end": 12.434},
+  {"kind": "target", "sentence": 3, "start": 13.452, "end": 14.533},
+  {"kind": "en", "sentence": 3, "start": 15.229, "end": 16.128},
+  {"kind": "target", "sentence": 4, "start": 17.364, "end": 18.359},
+  {"kind": "en", "sentence": 4, "start": 19.08, "end": 19.777},
+  {"kind": "target", "sentence": 5, "start": 20.905, "end": 22.14},
+  {"kind": "en", "sentence": 5, "start": 22.708, "end": 23.575},
+  {"kind": "target", "sentence": 6, "start": 24.715, "end": 25.989},
+  {"kind": "en", "sentence": 6, "start": 26.704, "end": 27.642},
+  {"kind": "target", "sentence": 7, "start": 28.825, "end": 30.712},
+  {"kind": "en", "sentence": 7, "start": 31.357, "end": 32.293},
+  {"kind": "target", "sentence": 8, "start": 33.392, "end": 35.5},
+  {"kind": "en", "sentence": 8, "start": 36.119, "end": 37.002}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 81,
+ "audio": "00081 네가.mp3",
+ "audio_sha256": "9d5344f6d1b5b68e02c6e8ba7abd1dd0f8fb4865e67bc668e6df3c258c6b81fa",
+ "duration": 33.608,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.495},
+  {"kind": "target", "sentence": 0, "start": 2.048, "end": 2.645},
+  {"kind": "en", "sentence": 0, "start": 3.336, "end": 3.9},
+  {"kind": "target", "sentence": 1, "start": 5.155, "end": 6.43},
+  {"kind": "en", "sentence": 1, "start": 7.099, "end": 7.972},
+  {"kind": "target", "sentence": 2, "start": 9.135, "end": 10.265},
+  {"kind": "en", "sentence": 2, "start": 10.937, "end": 11.538},
+  {"kind": "target", "sentence": 3, "start": 12.775, "end": 13.711},
+  {"kind": "en", "sentence": 3, "start": 14.374, "end": 15.072},
+  {"kind": "target", "sentence": 4, "start": 16.115, "end": 16.857},
+  {"kind": "en", "sentence": 4, "start": 17.526, "end": 18.319},
+  {"kind": "target", "sentence": 5, "start": 19.527, "end": 20.523},
+  {"kind": "en", "sentence": 5, "start": 21.123, "end": 21.657},
+  {"kind": "target", "sentence": 6, "start": 22.747, "end": 23.359},
+  {"kind": "en", "sentence": 6, "start": 24.001, "end": 24.78},
+  {"kind": "target", "sentence": 7, "start": 25.991, "end": 26.998},
+  {"kind": "en", "sentence": 7, "start": 27.676, "end": 28.628},
+  {"kind": "target", "sentence": 8, "start": 29.822, "end": 31.118},
+  {"kind": "en", "sentence": 8, "start": 31.705, "end": 32.556}
+ ]
+}
