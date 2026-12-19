@@ -90,5 +90,9 @@ issues on the [hub repo](https://github.com/ehsmeng/TowerOfLLM/issues).
   subtitle text is in this repo, and every course sentence is newly written.
 - **Word splitting** used [Kiwi](https://github.com/bab2min/kiwipiepy)
   (Apache License 2.0).
+- **Audio voice:** synthetic speech made with Chatterbox Multilingual; the
+  Korean voice is based on recordings from
+  [Google FLEURS](https://huggingface.co/datasets/google/fleurs), licensed
+  under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - The tools that generate the course are MIT-licensed, in
   [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
