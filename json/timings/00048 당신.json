@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 48,
+ "audio": "00048 당신.mp3",
+ "audio_sha256": "a508aceb8be2b4e8e6744db3781fee01f2f34298fd8be834e3aea6305ea777cd",
+ "duration": 32.371,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.497},
+  {"kind": "target", "sentence": 0, "start": 2.119, "end": 2.983},
+  {"kind": "en", "sentence": 0, "start": 3.669, "end": 4.522},
+  {"kind": "target", "sentence": 1, "start": 5.734, "end": 6.53},
+  {"kind": "en", "sentence": 1, "start": 7.19, "end": 8.527},
+  {"kind": "target", "sentence": 2, "start": 9.639, "end": 10.562},
+  {"kind": "en", "sentence": 2, "start": 11.232, "end": 12.175},
+  {"kind": "target", "sentence": 3, "start": 13.307, "end": 14.532},
+  {"kind": "en", "sentence": 3, "start": 15.133, "end": 15.843},
+  {"kind": "target", "sentence": 4, "start": 16.913, "end": 18.04},
+  {"kind": "en", "sentence": 4, "start": 18.694, "end": 19.808},
+  {"kind": "target", "sentence": 5, "start": 20.872, "end": 22.113},
+  {"kind": "en", "sentence": 5, "start": 22.758, "end": 23.695},
+  {"kind": "target", "sentence": 6, "start": 24.808, "end": 25.667},
+  {"kind": "en", "sentence": 6, "start": 26.393, "end": 27.255},
+  {"kind": "target", "sentence": 7, "start": 28.452, "end": 29.827},
+  {"kind": "en", "sentence": 7, "start": 30.434, "end": 31.307}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 28,
+ "audio": "00028 을.mp3",
+ "audio_sha256": "f8163f1eebe3e1cc5532376e7cf99bbfdadfb4d7f071d9e8d2b3026f87d44190",
+ "duration": 5.764,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.535},
+  {"kind": "target", "sentence": 0, "start": 2.087, "end": 2.885},
+  {"kind": "en", "sentence": 0, "start": 3.586, "end": 4.66}
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 18,
+ "audio": "00018 이야.mp3",
+ "audio_sha256": "80603615ea923d05bc5602ce161f47d34fc628a463ceedb0e62a19b8640b5f51",
+ "duration": 32.524,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.523},
+  {"kind": "target", "sentence": 0, "start": 2.175, "end": 2.915},
+  {"kind": "en", "sentence": 0, "start": 3.615, "end": 4.285},
+  {"kind": "target", "sentence": 1, "start": 5.345, "end": 6.482},
+  {"kind": "en", "sentence": 1, "start": 7.207, "end": 8.519},
+  {"kind": "target", "sentence": 2, "start": 9.52, "end": 10.554},
+  {"kind": "en", "sentence": 2, "start": 11.24, "end": 12.253},
+  {"kind": "target", "sentence": 3, "start": 13.322, "end": 14.17},
+  {"kind": "en", "sentence": 3, "start": 14.836, "end": 15.809},
+  {"kind": "target", "sentence": 4, "start": 16.987, "end": 17.893},
+  {"kind": "en", "sentence": 4, "start": 18.572, "end": 19.457},
+  {"kind": "target", "sentence": 5, "start": 20.671, "end": 21.821},
+  {"kind": "en", "sentence": 5, "start": 22.477, "end": 23.373},
+  {"kind": "target", "sentence": 6, "start": 24.499, "end": 25.497},
+  {"kind": "en", "sentence": 6, "start": 26.138, "end": 27.026},
+  {"kind": "target", "sentence": 7, "start": 28.215, "end": 29.342},
+  {"kind": "en", "sentence": 7, "start": 29.925, "end": 31.516}
+ ]
+}

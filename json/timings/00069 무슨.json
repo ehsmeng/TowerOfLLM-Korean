@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 69,
+ "audio": "00069 무슨.mp3",
+ "audio_sha256": "30a72ba2faa92586f4417caeeac07de56311960f5504f22436393715a0ffe5e4",
+ "duration": 40.012,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.634},
+  {"kind": "target", "sentence": 0, "start": 2.251, "end": 3.128},
+  {"kind": "en", "sentence": 0, "start": 3.756, "end": 4.477},
+  {"kind": "target", "sentence": 1, "start": 5.684, "end": 6.676},
+  {"kind": "en", "sentence": 1, "start": 7.277, "end": 8.012},
+  {"kind": "target", "sentence": 2, "start": 9.094, "end": 10.004},
+  {"kind": "en", "sentence": 2, "start": 10.639, "end": 11.121},
+  {"kind": "target", "sentence": 3, "start": 12.32, "end": 13.36},
+  {"kind": "en", "sentence": 3, "start": 13.948, "end": 14.43},
+  {"kind": "target", "sentence": 4, "start": 15.633, "end": 16.668},
+  {"kind": "en", "sentence": 4, "start": 17.212, "end": 18.051},
+  {"kind": "target", "sentence": 5, "start": 19.151, "end": 20.39},
+  {"kind": "en", "sentence": 5, "start": 21.01, "end": 22.617},
+  {"kind": "target", "sentence": 6, "start": 23.652, "end": 24.442},
+  {"kind": "en", "sentence": 6, "start": 25.088, "end": 26.224},
+  {"kind": "target", "sentence": 7, "start": 27.404, "end": 28.937},
+  {"kind": "en", "sentence": 7, "start": 29.607, "end": 30.911},
+  {"kind": "target", "sentence": 8, "start": 32.071, "end": 33.704},
+  {"kind": "en", "sentence": 8, "start": 34.278, "end": 35.91},
+  {"kind": "target", "sentence": 9, "start": 36.922, "end": 37.717},
+  {"kind": "en", "sentence": 9, "start": 38.331, "end": 39.036}
+ ]
+}

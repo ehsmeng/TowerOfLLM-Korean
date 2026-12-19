@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 2,
+ "audio": "00002 야.mp3",
+ "audio_sha256": "055fa5503b4da4b600798cfee71e40ca2e722e0516c608a99d132b6b1ab85313",
+ "duration": 20.057,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.32},
+  {"kind": "target", "sentence": 0, "start": 2.056, "end": 2.547},
+  {"kind": "en", "sentence": 0, "start": 3.198, "end": 3.745},
+  {"kind": "target", "sentence": 1, "start": 4.843, "end": 5.251},
+  {"kind": "en", "sentence": 1, "start": 6.006, "end": 6.58},
+  {"kind": "target", "sentence": 2, "start": 7.683, "end": 8.023},
+  {"kind": "en", "sentence": 2, "start": 8.697, "end": 9.068},
+  {"kind": "target", "sentence": 3, "start": 10.088, "end": 10.809},
+  {"kind": "en", "sentence": 3, "start": 11.51, "end": 12.074},
+  {"kind": "target", "sentence": 4, "start": 13.243, "end": 13.865},
+  {"kind": "en", "sentence": 4, "start": 14.549, "end": 15.119},
+  {"kind": "target", "sentence": 5, "start": 16.101, "end": 17.047},
+  {"kind": "en", "sentence": 5, "start": 17.717, "end": 19.038}
+ ]
+}

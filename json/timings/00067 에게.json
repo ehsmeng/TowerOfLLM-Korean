@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 67,
+ "audio": "00067 에게.mp3",
+ "audio_sha256": "7f4ad5bdcae397d17c6fc7f9a34a37c380d3061170a3ed1ed6c4a28d97c665ff",
+ "duration": 35.597,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.592},
+  {"kind": "target", "sentence": 0, "start": 2.21, "end": 3.668},
+  {"kind": "en", "sentence": 0, "start": 4.331, "end": 5.96},
+  {"kind": "target", "sentence": 1, "start": 7.022, "end": 8.418},
+  {"kind": "en", "sentence": 1, "start": 8.985, "end": 10.071},
+  {"kind": "target", "sentence": 2, "start": 11.206, "end": 12.642},
+  {"kind": "en", "sentence": 2, "start": 13.314, "end": 14.707},
+  {"kind": "target", "sentence": 3, "start": 15.748, "end": 17.042},
+  {"kind": "en", "sentence": 3, "start": 17.687, "end": 18.32},
+  {"kind": "target", "sentence": 4, "start": 19.467, "end": 20.623},
+  {"kind": "en", "sentence": 4, "start": 21.232, "end": 22.186},
+  {"kind": "target", "sentence": 5, "start": 23.472, "end": 24.852},
+  {"kind": "en", "sentence": 5, "start": 25.53, "end": 25.999},
+  {"kind": "target", "sentence": 6, "start": 27.188, "end": 29.111},
+  {"kind": "en", "sentence": 6, "start": 29.677, "end": 30.55},
+  {"kind": "target", "sentence": 7, "start": 31.7, "end": 33.096},
+  {"kind": "en", "sentence": 7, "start": 33.846, "end": 34.478}
+ ]
+}
