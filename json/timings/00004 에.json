@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 4,
+ "audio": "00004 에.mp3",
+ "audio_sha256": "cbc40b216ce7b90481a2a844fc648d16afb226a22839d26fcf71e5c53d83e5e3",
+ "duration": 24.105,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.013, "end": 0.442},
+  {"kind": "target", "sentence": 0, "start": 2.058, "end": 3.127},
+  {"kind": "en", "sentence": 0, "start": 3.812, "end": 4.287},
+  {"kind": "target", "sentence": 1, "start": 5.455, "end": 7.032},
+  {"kind": "en", "sentence": 1, "start": 7.679, "end": 8.901},
+  {"kind": "target", "sentence": 2, "start": 10.109, "end": 11.412},
+  {"kind": "en", "sentence": 2, "start": 12.115, "end": 13.003},
+  {"kind": "target", "sentence": 3, "start": 14.121, "end": 14.739},
+  {"kind": "en", "sentence": 3, "start": 15.502, "end": 16.029},
+  {"kind": "target", "sentence": 4, "start": 17.14, "end": 17.883},
+  {"kind": "en", "sentence": 4, "start": 18.552, "end": 19.309},
+  {"kind": "target", "sentence": 5, "start": 20.516, "end": 21.595},
+  {"kind": "en", "sentence": 5, "start": 22.233, "end": 22.972}
+ ]
+}
