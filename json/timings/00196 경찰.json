@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 196,
+ "audio": "00196 경찰.mp3",
+ "audio_sha256": "44e4a861cd5463b32b1e79db2369458da7d37c99408bec649b8fe24690a15f90",
+ "duration": 45.158,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.05, "end": 0.692},
+  {"kind": "target", "sentence": 0, "start": 2.269, "end": 3.027},
+  {"kind": "en", "sentence": 0, "start": 3.664, "end": 4.62},
+  {"kind": "target", "sentence": 1, "start": 5.713, "end": 6.426},
+  {"kind": "en", "sentence": 1, "start": 7.11, "end": 7.809},
+  {"kind": "target", "sentence": 2, "start": 8.975, "end": 10.311},
+  {"kind": "en", "sentence": 2, "start": 10.979, "end": 12.578},
+  {"kind": "target", "sentence": 3, "start": 13.618, "end": 16.213},
+  {"kind": "en", "sentence": 3, "start": 16.862, "end": 19.139},
+  {"kind": "target", "sentence": 4, "start": 20.234, "end": 21.434},
+  {"kind": "en", "sentence": 4, "start": 22.143, "end": 23.081},
+  {"kind": "target", "sentence": 5, "start": 24.121, "end": 25.169},
+  {"kind": "en", "sentence": 5, "start": 25.902, "end": 26.763},
+  {"kind": "target", "sentence": 6, "start": 27.741, "end": 29.221},
+  {"kind": "en", "sentence": 6, "start": 29.877, "end": 31.256},
+  {"kind": "target", "sentence": 7, "start": 32.31, "end": 33.546},
+  {"kind": "en", "sentence": 7, "start": 34.135, "end": 35.085},
+  {"kind": "target", "sentence": 8, "start": 36.084, "end": 37.561},
+  {"kind": "en", "sentence": 8, "start": 38.235, "end": 39.134},
+  {"kind": "target", "sentence": 9, "start": 40.409, "end": 42.098},
+  {"kind": "en", "sentence": 9, "start": 42.719, "end": 44.103}
+ ]
+}
