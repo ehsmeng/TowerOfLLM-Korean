@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 186,
+ "audio": "00186 아주.mp3",
+ "audio_sha256": "cd46665ce4fdd66633f6ebb0bd999901df078fdc20b906f8c73c49b406de7d03",
+ "duration": 35.6,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.017, "end": 0.467},
+  {"kind": "target", "sentence": 0, "start": 2.108, "end": 2.743},
+  {"kind": "en", "sentence": 0, "start": 3.372, "end": 4.176},
+  {"kind": "target", "sentence": 1, "start": 5.303, "end": 6.65},
+  {"kind": "en", "sentence": 1, "start": 7.297, "end": 8.206},
+  {"kind": "target", "sentence": 2, "start": 9.344, "end": 10.599},
+  {"kind": "en", "sentence": 2, "start": 11.267, "end": 12.536},
+  {"kind": "target", "sentence": 3, "start": 13.646, "end": 14.611},
+  {"kind": "en", "sentence": 3, "start": 15.185, "end": 16.114},
+  {"kind": "target", "sentence": 4, "start": 17.279, "end": 18.476},
+  {"kind": "en", "sentence": 4, "start": 19.108, "end": 20.281},
+  {"kind": "target", "sentence": 5, "start": 21.434, "end": 23.011},
+  {"kind": "en", "sentence": 5, "start": 23.689, "end": 25.212},
+  {"kind": "target", "sentence": 6, "start": 26.33, "end": 27.72},
+  {"kind": "en", "sentence": 6, "start": 28.395, "end": 29.868},
+  {"kind": "target", "sentence": 7, "start": 30.974, "end": 32.253},
+  {"kind": "en", "sentence": 7, "start": 32.996, "end": 34.5}
+ ]
+}
