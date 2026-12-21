@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 104,
+ "audio": "00104 그녀.mp3",
+ "audio_sha256": "9e515fae2527c537a65a2b3e664b976dff9dcb732c970c06487aea8faec27c88",
+ "duration": 39.462,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.018, "end": 0.551},
+  {"kind": "target", "sentence": 0, "start": 2.174, "end": 3.606},
+  {"kind": "en", "sentence": 0, "start": 4.241, "end": 5.144},
+  {"kind": "target", "sentence": 1, "start": 6.297, "end": 7.847},
+  {"kind": "en", "sentence": 1, "start": 8.594, "end": 9.401},
+  {"kind": "target", "sentence": 2, "start": 10.552, "end": 11.773},
+  {"kind": "en", "sentence": 2, "start": 12.48, "end": 13.144},
+  {"kind": "target", "sentence": 3, "start": 14.252, "end": 15.706},
+  {"kind": "en", "sentence": 3, "start": 16.381, "end": 17.484},
+  {"kind": "target", "sentence": 4, "start": 18.652, "end": 19.864},
+  {"kind": "en", "sentence": 4, "start": 20.542, "end": 21.52},
+  {"kind": "target", "sentence": 5, "start": 22.704, "end": 23.837},
+  {"kind": "en", "sentence": 5, "start": 24.45, "end": 25.777},
+  {"kind": "target", "sentence": 6, "start": 26.923, "end": 28.284},
+  {"kind": "en", "sentence": 6, "start": 28.923, "end": 30.155},
+  {"kind": "target", "sentence": 7, "start": 31.318, "end": 32.471},
+  {"kind": "en", "sentence": 7, "start": 33.168, "end": 34.144},
+  {"kind": "target", "sentence": 8, "start": 35.261, "end": 36.812},
+  {"kind": "en", "sentence": 8, "start": 37.445, "end": 38.41}
+ ]
+}
