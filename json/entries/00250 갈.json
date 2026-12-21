@@ -33,10 +33,10 @@
         },
         {
           "text": "같이 갈 사람 있어?",
-          "en": "Is anyone coming along?",
+          "en": "Is there anyone who'll go with me?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "같이 갈 사람 있어? literally asks 'Is there anyone to go with (me)?'; 'Is anyone coming along?' loses the modifier structure the entry teaches. Suggest 'Is there anyone to go with?' or 'Anyone want to go with me?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "집에 갈 시간이야.",

@@ -37,8 +37,7 @@
           "text": "아뇨, 아직이에요.",
           "en": "No, not yet.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 아직이에요 (suggests 이직이에요 / 요직이에요 / 사직이에요)."
+          "grammar_notes": []
         },
         {
           "text": "아뇨, 제 거 아니에요.",
