@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 108,
+ "audio": "00108 아빠.mp3",
+ "audio_sha256": "561d553c7dd366a61fbf060a87aeeacadf28a0fcbce62717e31a0da7e92eac8f",
+ "duration": 43.526,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.012, "end": 0.621},
+  {"kind": "target", "sentence": 0, "start": 2.244, "end": 3.548},
+  {"kind": "en", "sentence": 0, "start": 4.194, "end": 5.165},
+  {"kind": "target", "sentence": 1, "start": 6.31, "end": 7.731},
+  {"kind": "en", "sentence": 1, "start": 8.381, "end": 9.197},
+  {"kind": "target", "sentence": 2, "start": 10.367, "end": 12.313},
+  {"kind": "en", "sentence": 2, "start": 12.983, "end": 14.024},
+  {"kind": "target", "sentence": 3, "start": 15.215, "end": 16.089},
+  {"kind": "en", "sentence": 3, "start": 16.762, "end": 17.564},
+  {"kind": "target", "sentence": 4, "start": 18.644, "end": 19.411},
+  {"kind": "en", "sentence": 4, "start": 20.124, "end": 21.037},
+  {"kind": "target", "sentence": 5, "start": 22.064, "end": 23.735},
+  {"kind": "en", "sentence": 5, "start": 24.419, "end": 25.626},
+  {"kind": "target", "sentence": 6, "start": 26.707, "end": 28.016},
+  {"kind": "en", "sentence": 6, "start": 28.762, "end": 29.585},
+  {"kind": "target", "sentence": 7, "start": 30.663, "end": 31.905},
+  {"kind": "en", "sentence": 7, "start": 32.549, "end": 33.632},
+  {"kind": "target", "sentence": 8, "start": 34.734, "end": 35.923},
+  {"kind": "en", "sentence": 8, "start": 36.554, "end": 37.495},
+  {"kind": "target", "sentence": 9, "start": 38.64, "end": 40.567},
+  {"kind": "en", "sentence": 9, "start": 41.246, "end": 42.462}
+ ]
+}
