@@ -51,11 +51,11 @@
           "grammar_notes": []
         },
         {
-          "text": "그녀도 여기 있어요.",
-          "en": "She's here too.",
-          "register": "polite",
+          "text": "그녀도 부산 사람이다.",
+          "en": "She is from Busan too.",
+          "register": "casual",
           "grammar_notes": [],
-          "review": "그녀 combined with polite spoken 해요체 (그녀도 여기 있어요) sounds like translationese; in speech you would say 그 사람도 여기 있어요. Prefer a written-style sentence such as 그녀도 여기 있다."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "그녀가 한 말이다.",
@@ -64,11 +64,11 @@
           "grammar_notes": []
         },
         {
-          "text": "그녀는 어디 있어?",
-          "en": "Where is she?",
+          "text": "그녀는 미나의 엄마이다.",
+          "en": "She is Mina's mother.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "그녀 in a spoken casual question (그녀는 어디 있어?) is unnatural; the concept note itself says speakers use the name or 그 사람 instead. Use a written-style sentence, or 그 사람은 어디 있어?"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         }
       ]
     }

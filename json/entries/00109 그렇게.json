@@ -74,11 +74,11 @@
           "grammar_notes": []
         },
         {
-          "text": "그녀가 그렇게 좋아?",
-          "en": "You like her that much?",
+          "text": "미나가 그렇게 좋아?",
+          "en": "You like Mina that much?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "그녀가 그렇게 좋아? is a conversational question, but 그녀 is a written pronoun that no one would use here; a name or 그 사람 would be natural."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         }
       ]
     }
