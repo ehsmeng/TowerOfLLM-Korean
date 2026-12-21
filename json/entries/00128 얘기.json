@@ -14,11 +14,11 @@
       "morph": "contraction of 이야기",
       "sentences": [
         {
-          "text": "얘기 좀 해.",
+          "text": "우리 얘기 좀 해.",
           "en": "Let's talk.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "Casual 해 cannot make a 'let's' suggestion, so bare 얘기 좀 해 reads as 'Talk to me / Say something'. Translate it that way, or use 우리 얘기 좀 해 or 얘기 좀 하자 for 'Let's talk.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "얘기 좀 해요.",
