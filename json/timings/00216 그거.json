@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 216,
+ "audio": "00216 그거.mp3",
+ "audio_sha256": "14eaa01f9cad7f980f1c232eacf468f47863d41f06182808d1833265ae7d80c1",
+ "duration": 28.582,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.103, "end": 0.53},
+  {"kind": "target", "sentence": 0, "start": 2.172, "end": 2.843},
+  {"kind": "en", "sentence": 0, "start": 3.511, "end": 4.034},
+  {"kind": "target", "sentence": 1, "start": 5.291, "end": 5.826},
+  {"kind": "en", "sentence": 1, "start": 6.512, "end": 7.221},
+  {"kind": "target", "sentence": 2, "start": 8.292, "end": 9.329},
+  {"kind": "en", "sentence": 2, "start": 9.879, "end": 10.393},
+  {"kind": "target", "sentence": 3, "start": 11.579, "end": 12.696},
+  {"kind": "en", "sentence": 3, "start": 13.247, "end": 13.892},
+  {"kind": "target", "sentence": 4, "start": 14.958, "end": 15.5},
+  {"kind": "en", "sentence": 4, "start": 16.16, "end": 16.57},
+  {"kind": "target", "sentence": 5, "start": 17.783, "end": 18.738},
+  {"kind": "en", "sentence": 5, "start": 19.452, "end": 20.017},
+  {"kind": "target", "sentence": 6, "start": 21.208, "end": 22.23},
+  {"kind": "en", "sentence": 6, "start": 22.879, "end": 23.429},
+  {"kind": "target", "sentence": 7, "start": 24.686, "end": 25.678},
+  {"kind": "en", "sentence": 7, "start": 26.275, "end": 27.505}
+ ]
+}
