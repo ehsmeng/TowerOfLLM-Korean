@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 150,
+ "audio": "00150 놈.mp3",
+ "audio_sha256": "30f27ba5c6f812ae2163d23ae9f5ac84fcb16c6ff0b2f29ab1579ecd65d96102",
+ "duration": 27.931,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.006, "end": 0.376},
+  {"kind": "target", "sentence": 0, "start": 2.024, "end": 3.001},
+  {"kind": "en", "sentence": 0, "start": 3.665, "end": 4.35},
+  {"kind": "target", "sentence": 1, "start": 5.392, "end": 7.201},
+  {"kind": "en", "sentence": 1, "start": 7.816, "end": 9.264},
+  {"kind": "target", "sentence": 2, "start": 10.452, "end": 11.391},
+  {"kind": "en", "sentence": 2, "start": 12.05, "end": 13.059},
+  {"kind": "target", "sentence": 3, "start": 14.185, "end": 15.727},
+  {"kind": "en", "sentence": 3, "start": 16.385, "end": 17.744},
+  {"kind": "target", "sentence": 4, "start": 18.973, "end": 20.09},
+  {"kind": "en", "sentence": 4, "start": 20.738, "end": 22.164},
+  {"kind": "target", "sentence": 5, "start": 23.507, "end": 25.014},
+  {"kind": "en", "sentence": 5, "start": 25.575, "end": 26.997}
+ ]
+}
