@@ -6,9 +6,8 @@ audio file. Every sentence uses only words you have already met (an "n+1"
 course), so you can read and listen from the first page. Both casual and
 polite Korean are taught, and every sentence says which one it is.
 
-> **Status: in progress.** The first 250 words have their entries and
-> book; audio for words 1-100 is done and 101-250 is being recorded. A
-> 1,000-word book may follow. The word list ([`json/words.json`](json/words.json)) already ranks 5,000 forms
+> **Status: in progress.** The first 250 words have their entries, book
+> and audio. A 1,000-word book may follow. The word list ([`json/words.json`](json/words.json)) already ranks 5,000 forms
 > in learning order.
 
 - **Book:** `first 250 korean words.pdf` — the course as one printable PDF,
