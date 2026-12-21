@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 231,
+ "audio": "00231 자네.mp3",
+ "audio_sha256": "64709248c6a1067923742b1aa5c65cf3b21b960b2e3e5069a245133dea409eb1",
+ "duration": 28.946,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.098, "end": 0.621},
+  {"kind": "target", "sentence": 0, "start": 2.372, "end": 3.628},
+  {"kind": "en", "sentence": 0, "start": 4.203, "end": 4.77},
+  {"kind": "target", "sentence": 1, "start": 5.891, "end": 7.196},
+  {"kind": "en", "sentence": 1, "start": 7.868, "end": 8.95},
+  {"kind": "target", "sentence": 2, "start": 10.14, "end": 11.079},
+  {"kind": "en", "sentence": 2, "start": 11.705, "end": 12.511},
+  {"kind": "target", "sentence": 3, "start": 13.694, "end": 14.622},
+  {"kind": "en", "sentence": 3, "start": 15.215, "end": 15.839},
+  {"kind": "target", "sentence": 4, "start": 16.984, "end": 18.009},
+  {"kind": "en", "sentence": 4, "start": 18.627, "end": 19.918},
+  {"kind": "target", "sentence": 5, "start": 21.045, "end": 22.397},
+  {"kind": "en", "sentence": 5, "start": 23.094, "end": 23.901},
+  {"kind": "target", "sentence": 6, "start": 25.032, "end": 26.464},
+  {"kind": "en", "sentence": 6, "start": 27.126, "end": 27.936}
+ ]
+}
