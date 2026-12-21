@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 114,
+ "audio": "00114 생각.mp3",
+ "audio_sha256": "f8333e575d3bc0b5908e99c701242648ac5b1f9f376632ed23b97c13d3290931",
+ "duration": 42.441,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.017, "end": 0.573},
+  {"kind": "target", "sentence": 0, "start": 2.372, "end": 3.385},
+  {"kind": "en", "sentence": 0, "start": 4.033, "end": 4.951},
+  {"kind": "target", "sentence": 1, "start": 6.151, "end": 7.957},
+  {"kind": "en", "sentence": 1, "start": 8.509, "end": 9.412},
+  {"kind": "target", "sentence": 2, "start": 10.399, "end": 11.359},
+  {"kind": "en", "sentence": 2, "start": 12.027, "end": 12.906},
+  {"kind": "target", "sentence": 3, "start": 13.993, "end": 14.837},
+  {"kind": "en", "sentence": 3, "start": 15.509, "end": 16.424},
+  {"kind": "target", "sentence": 4, "start": 17.708, "end": 18.757},
+  {"kind": "en", "sentence": 4, "start": 19.404, "end": 20.451},
+  {"kind": "target", "sentence": 5, "start": 21.5, "end": 22.649},
+  {"kind": "en", "sentence": 5, "start": 23.281, "end": 24.24},
+  {"kind": "target", "sentence": 6, "start": 25.351, "end": 26.694},
+  {"kind": "en", "sentence": 6, "start": 27.337, "end": 28.28},
+  {"kind": "target", "sentence": 7, "start": 29.391, "end": 30.896},
+  {"kind": "en", "sentence": 7, "start": 31.536, "end": 32.824},
+  {"kind": "target", "sentence": 8, "start": 33.86, "end": 34.994},
+  {"kind": "en", "sentence": 8, "start": 35.644, "end": 36.445},
+  {"kind": "target", "sentence": 9, "start": 37.616, "end": 39.208},
+  {"kind": "en", "sentence": 9, "start": 39.962, "end": 41.516}
+ ]
+}
