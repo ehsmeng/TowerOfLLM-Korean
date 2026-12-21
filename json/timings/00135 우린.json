@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 135,
+ "audio": "00135 우린.mp3",
+ "audio_sha256": "aafe497ec49678e6824e39c12995736255b5bb6546672f79ab5799d464b5af95",
+ "duration": 40.022,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.015, "end": 0.575},
+  {"kind": "target", "sentence": 0, "start": 2.201, "end": 3.052},
+  {"kind": "en", "sentence": 0, "start": 3.71, "end": 4.501},
+  {"kind": "target", "sentence": 1, "start": 5.57, "end": 6.574},
+  {"kind": "en", "sentence": 1, "start": 7.29, "end": 7.98},
+  {"kind": "target", "sentence": 2, "start": 9.053, "end": 10.594},
+  {"kind": "en", "sentence": 2, "start": 11.172, "end": 12.126},
+  {"kind": "target", "sentence": 3, "start": 13.276, "end": 14.661},
+  {"kind": "en", "sentence": 3, "start": 15.344, "end": 16.184},
+  {"kind": "target", "sentence": 4, "start": 17.193, "end": 17.956},
+  {"kind": "en", "sentence": 4, "start": 18.627, "end": 19.475},
+  {"kind": "target", "sentence": 5, "start": 20.669, "end": 21.622},
+  {"kind": "en", "sentence": 5, "start": 22.197, "end": 23.067},
+  {"kind": "target", "sentence": 6, "start": 24.168, "end": 25.355},
+  {"kind": "en", "sentence": 6, "start": 26.075, "end": 26.924},
+  {"kind": "target", "sentence": 7, "start": 27.957, "end": 29.131},
+  {"kind": "en", "sentence": 7, "start": 29.739, "end": 30.697},
+  {"kind": "target", "sentence": 8, "start": 31.82, "end": 33.168},
+  {"kind": "en", "sentence": 8, "start": 33.834, "end": 34.937},
+  {"kind": "target", "sentence": 9, "start": 36.062, "end": 37.533},
+  {"kind": "en", "sentence": 9, "start": 38.164, "end": 39.102}
+ ]
+}
