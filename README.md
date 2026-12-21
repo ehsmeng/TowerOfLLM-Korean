@@ -6,15 +6,15 @@ audio file. Every sentence uses only words you have already met (an "n+1"
 course), so you can read and listen from the first page. Both casual and
 polite Korean are taught, and every sentence says which one it is.
 
-> **Status: in progress.** The first 100 words have their entries, book
-> and audio. This is a proof of concept; a 1,000-word book may follow. The
-> word list ([`json/words.json`](json/words.json)) already ranks 5,000 forms
+> **Status: in progress.** The first 250 words have their entries and
+> book; audio for words 1-100 is done and 101-250 is being recorded. A
+> 1,000-word book may follow. The word list ([`json/words.json`](json/words.json)) already ranks 5,000 forms
 > in learning order.
 
-- **Book:** `first 100 korean words.pdf` — the course as one printable PDF,
+- **Book:** `first 250 korean words.pdf` — the course as one printable PDF,
   with a romanization for every word and polite sentences marked.
 - **Audio:** `audio/` — one mp3 per word: the word, then each example
-  sentence in Korean followed by its English translation (not yet built).
+  sentence in Korean followed by its English translation.
 - **Data:** [`json/`](json) — the same content as structured JSON, for apps,
   flashcard decks or your own tools.
 
@@ -49,7 +49,7 @@ hub repo, [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
 Every word has a five-digit learning-order number and keeps it everywhere:
 
 ```
-first 100 korean words.pdf    the book
+first 250 korean words.pdf    the book
 audio/00001 <word>.mp3        word 1, audio
 json/entries/00001 <word>.json  word 1, text: meanings, sentences, translations, notes
 json/timings/00001 <word>.json  word 1, when each line of its mp3 starts and ends (for apps)
