@@ -64,11 +64,11 @@
           "grammar_notes": []
         },
         {
-          "text": "그녀는 아직 몰라.",
+          "text": "그 사람은 아직 몰라.",
           "en": "She doesn't know yet.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "그녀 is mainly a written or literary pronoun, so 그녀는 아직 몰라 sounds unnatural in casual speech. Suggested fix: 그 사람은 아직 몰라 or 걔는 아직 몰라."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "몰라, 그냥 가자.",
