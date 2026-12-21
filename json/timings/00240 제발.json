@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 240,
+ "audio": "00240 제발.mp3",
+ "audio_sha256": "2525e2f202866d819c9978e593b47c16ffbc289564e58246a20fd551a2a8c0a0",
+ "duration": 37.602,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.115, "end": 0.533},
+  {"kind": "target", "sentence": 0, "start": 2.359, "end": 3.741},
+  {"kind": "en", "sentence": 0, "start": 4.482, "end": 5.32},
+  {"kind": "target", "sentence": 1, "start": 6.501, "end": 7.026},
+  {"kind": "en", "sentence": 1, "start": 7.755, "end": 8.273},
+  {"kind": "target", "sentence": 2, "start": 9.431, "end": 10.337},
+  {"kind": "en", "sentence": 2, "start": 10.943, "end": 11.893},
+  {"kind": "target", "sentence": 3, "start": 12.958, "end": 14.19},
+  {"kind": "en", "sentence": 3, "start": 14.877, "end": 15.8},
+  {"kind": "target", "sentence": 4, "start": 16.857, "end": 18.557},
+  {"kind": "en", "sentence": 4, "start": 19.248, "end": 20.333},
+  {"kind": "target", "sentence": 5, "start": 21.433, "end": 22.526},
+  {"kind": "en", "sentence": 5, "start": 23.186, "end": 24.397},
+  {"kind": "target", "sentence": 6, "start": 25.502, "end": 26.963},
+  {"kind": "en", "sentence": 6, "start": 27.697, "end": 28.635},
+  {"kind": "target", "sentence": 7, "start": 29.797, "end": 31.008},
+  {"kind": "en", "sentence": 7, "start": 31.669, "end": 32.572},
+  {"kind": "target", "sentence": 8, "start": 33.857, "end": 35.145},
+  {"kind": "en", "sentence": 8, "start": 35.782, "end": 36.692}
+ ]
+}
