@@ -32,11 +32,11 @@
           "grammar_notes": []
         },
         {
-          "text": "저 분이 경찰이라고 해요.",
-          "en": "They say that man is a police officer.",
+          "text": "그 사람이 경찰이라고 해요.",
+          "en": "They say he's a police officer.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "저분 is a single pronoun in the standard dictionary and should be written without a space: 저분이 경찰이라고 해요."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "그 사람이 내 가족이라고 했어.",
