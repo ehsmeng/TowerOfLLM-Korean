@@ -55,18 +55,18 @@
           "grammar_notes": []
         },
         {
-          "text": "계속 해 봐.",
-          "en": "Keep at it.",
+          "text": "계속 가.",
+          "en": "Keep going.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "계속하다 is a single verb, so the standard spacing is 계속해 봐."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "계속 문제가 있어요.",
-          "en": "There keep being problems.",
+          "en": "There are problems all the time.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "'There keep being problems.' is unnatural English. Suggested: 'There are problems all the time.' or 'Problems keep coming up.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "계속 같이 있어요.",

@@ -50,10 +50,10 @@
         },
         {
           "text": "아버지 생각이 나.",
-          "en": "I'm thinking of my father.",
+          "en": "I'm reminded of my father.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "아버지 생각이 나 means 'my father comes to mind' or 'I miss my father', a spontaneous recollection, not deliberate 'thinking of'. Suggested: 'I'm reminded of my father.' or 'I miss my father.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "저 사람이 제 아버지예요.",

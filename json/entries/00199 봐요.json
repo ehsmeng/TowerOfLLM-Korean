@@ -33,10 +33,10 @@
         },
         {
           "text": "저 좀 봐요.",
-          "en": "Look at me for a second.",
+          "en": "Can I see you for a second?",
           "register": "polite",
           "grammar_notes": [],
-          "review": "저 좀 봐요 is very commonly the idiom 'Can I have a word with you?' rather than literally 'look at me'. The translation should mention this nuance, or the sentence should be replaced."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "왜 계속 저를 봐요?",
@@ -93,11 +93,11 @@
           "grammar_notes": []
         },
         {
-          "text": "한 번 해 봐요.",
-          "en": "Try it once.",
+          "text": "그냥 해 봐요.",
+          "en": "Just give it a try.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "In the 'try' sense the natural expression is 한번 해 봐요 (written together, 'give it a try'). 한 번 with a space means literally 'one time', which is unusual with -어 보다. Suggested: 한번 해 봐요 = 'Give it a try.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         }
       ]
     }

@@ -35,10 +35,10 @@
         },
         {
           "text": "이거 알고 있어?",
-          "en": "Did you know this?",
+          "en": "Do you know about this?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "이거 알고 있어? is present tense, 'Do you know this?' / 'Are you aware of this?'. 'Did you know this?' suggests past or new information and misleads learners about the tense. Suggested: 'Do you know this?'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "그 사람 이름 알고 있어요?",
@@ -85,11 +85,11 @@
       "morph": "connective -고",
       "sentences": [
         {
-          "text": "잘 알고 말해.",
+          "text": "알고 말해.",
           "en": "Know what you're talking about before you say it.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "잘 알고 말해 is a bit odd. Natives say 알고 말해 or 제대로 알고 말해 ('know what you're talking about'), so 잘 is awkward here; consider dropping 잘."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         }
       ]
     }
