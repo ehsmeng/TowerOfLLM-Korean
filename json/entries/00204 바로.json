@@ -69,10 +69,10 @@
         },
         {
           "text": "바로 저예요.",
-          "en": "That's me.",
+          "en": "I'm the one.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "The translation 'That's me.' drops the emphatic 바로, which is the meaning this sentence is meant to show. Suggest 'That's me, right here.' or 'It's me, the very one.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "바로 그 사람이야.",

@@ -41,10 +41,10 @@
         },
         {
           "text": "여기 아니에요.",
-          "en": "It's not here.",
+          "en": "This isn't the place.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "'여기 아니에요' means 'This isn't the place / Not here (wrong place)'. The English 'It's not here' suggests the thing is absent (여기 없어요), which may confuse learners. Suggest 'This isn't the place.' or 'It's not this place.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "그 사람은 제 남자 친구가 아니에요.",
