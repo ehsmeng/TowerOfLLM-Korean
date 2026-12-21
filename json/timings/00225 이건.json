@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 225,
+ "audio": "00225 이건.mp3",
+ "audio_sha256": "060a7ad70e1ad7ae5d9fb15744109ac8766bb44cc3f63b45aec56c3cdc6def10",
+ "duration": 40.776,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.095, "end": 0.597},
+  {"kind": "target", "sentence": 0, "start": 2.223, "end": 3.047},
+  {"kind": "en", "sentence": 0, "start": 3.756, "end": 4.49},
+  {"kind": "target", "sentence": 1, "start": 5.591, "end": 6.479},
+  {"kind": "en", "sentence": 1, "start": 7.198, "end": 7.93},
+  {"kind": "target", "sentence": 2, "start": 9.144, "end": 9.945},
+  {"kind": "en", "sentence": 2, "start": 10.578, "end": 11.468},
+  {"kind": "target", "sentence": 3, "start": 12.548, "end": 13.687},
+  {"kind": "en", "sentence": 3, "start": 14.231, "end": 14.872},
+  {"kind": "target", "sentence": 4, "start": 16.017, "end": 17.751},
+  {"kind": "en", "sentence": 4, "start": 18.472, "end": 19.234},
+  {"kind": "target", "sentence": 5, "start": 20.522, "end": 22.063},
+  {"kind": "en", "sentence": 5, "start": 22.748, "end": 23.584},
+  {"kind": "target", "sentence": 6, "start": 24.717, "end": 26.026},
+  {"kind": "en", "sentence": 6, "start": 26.599, "end": 27.624},
+  {"kind": "target", "sentence": 7, "start": 28.693, "end": 29.966},
+  {"kind": "en", "sentence": 7, "start": 30.554, "end": 31.744},
+  {"kind": "target", "sentence": 8, "start": 32.777, "end": 33.612},
+  {"kind": "en", "sentence": 8, "start": 34.198, "end": 34.873},
+  {"kind": "target", "sentence": 9, "start": 36.073, "end": 37.791},
+  {"kind": "en", "sentence": 9, "start": 38.436, "end": 39.716}
+ ]
+}
