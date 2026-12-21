@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 227,
+ "audio": "00227 손.mp3",
+ "audio_sha256": "6595367d8390fb52951fecdf3c513c04aa60afda8dbac6db077fe319b72b52a6",
+ "duration": 35.958,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.013, "end": 0.37},
+  {"kind": "target", "sentence": 0, "start": 2.03, "end": 2.617},
+  {"kind": "en", "sentence": 0, "start": 3.38, "end": 4.192},
+  {"kind": "target", "sentence": 1, "start": 5.288, "end": 5.934},
+  {"kind": "en", "sentence": 1, "start": 6.632, "end": 7.424},
+  {"kind": "target", "sentence": 2, "start": 8.517, "end": 9.472},
+  {"kind": "en", "sentence": 2, "start": 10.103, "end": 10.873},
+  {"kind": "target", "sentence": 3, "start": 12.059, "end": 13.205},
+  {"kind": "en", "sentence": 3, "start": 13.748, "end": 15.423},
+  {"kind": "target", "sentence": 4, "start": 16.513, "end": 17.986},
+  {"kind": "en", "sentence": 4, "start": 18.695, "end": 19.786},
+  {"kind": "target", "sentence": 5, "start": 20.946, "end": 21.673},
+  {"kind": "en", "sentence": 5, "start": 22.358, "end": 22.76},
+  {"kind": "target", "sentence": 6, "start": 23.991, "end": 24.671},
+  {"kind": "en", "sentence": 6, "start": 25.388, "end": 26.058},
+  {"kind": "target", "sentence": 7, "start": 27.251, "end": 28.616},
+  {"kind": "en", "sentence": 7, "start": 29.186, "end": 30.52},
+  {"kind": "target", "sentence": 8, "start": 31.604, "end": 33.05},
+  {"kind": "en", "sentence": 8, "start": 33.727, "end": 34.85}
+ ]
+}
