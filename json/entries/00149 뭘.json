@@ -68,15 +68,13 @@
           "text": "뭘요.",
           "en": "Don't mention it.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 뭘요 (suggests 뭐요 / 뭘 요)."
+          "grammar_notes": []
         },
         {
           "text": "아, 뭘요.",
           "en": "Oh, it's nothing.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 뭘요 (suggests 뭐요 / 뭘 요)."
+          "grammar_notes": []
         }
       ]
     }

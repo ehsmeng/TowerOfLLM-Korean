@@ -14,12 +14,12 @@
       "sentences": [
         {
           "text": "두 사람은 친구야?",
-          "en": "Are you two friends?",
+          "en": "Are those two friends?",
           "register": "casual",
           "grammar_notes": [
             "number.du_two"
           ],
-          "review": "두 사람은 친구야? with contrastive 은 reads most naturally as asking about two other people ('Are the two of them friends?'), not addressing them directly. Suggest translating it as 'Are those two friends?' or changing the Korean to 둘이 친구야? for 'Are you two friends?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "두 번은 안 돼.",

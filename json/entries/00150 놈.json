@@ -40,10 +40,10 @@
         },
         {
           "text": "다 같은 놈들이야.",
-          "en": "They're all the same.",
+          "en": "They're all the same kind of jerks.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "The translation 'They're all the same.' drops 놈, which is the word being taught, along with its rough, contemptuous tone. Suggest 'They're all the same kind of guys.' or 'They're all the same jerks.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "어떻게 그런 놈이 있어?",

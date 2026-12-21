@@ -79,8 +79,7 @@
           "text": "모두 잠깐만요.",
           "en": "Everyone, just a moment.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 잠깐만요 (suggests 잠깐만이 / 잠깐만의 / 잠깐만 요)."
+          "grammar_notes": []
         }
       ]
     }

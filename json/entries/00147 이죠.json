@@ -51,10 +51,10 @@
         },
         {
           "text": "서울이죠?",
-          "en": "You're in Seoul, right?",
+          "en": "It's Seoul, right?",
           "register": "polite",
           "grammar_notes": [],
-          "review": "서울이죠? literally means 'It's Seoul, right?'; 'You're in Seoul, right?' only fits a specific context such as a phone call, so the English adds a subject and meaning the Korean doesn't have. Suggest 'It's Seoul, right?' or 'This is Seoul, right?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         }
       ]
     }
