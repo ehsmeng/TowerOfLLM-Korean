@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 195,
+ "audio": "00195 인데.mp3",
+ "audio_sha256": "80204dcc073d63ba2e9bc477392bc13555a6d845afa218daa22130f40560ec98",
+ "duration": 34.858,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.085, "end": 0.746},
+  {"kind": "target", "sentence": 0, "start": 2.393, "end": 4.276},
+  {"kind": "en", "sentence": 0, "start": 4.912, "end": 6.621},
+  {"kind": "target", "sentence": 1, "start": 7.804, "end": 9.553},
+  {"kind": "en", "sentence": 1, "start": 10.108, "end": 12.06},
+  {"kind": "target", "sentence": 2, "start": 13.081, "end": 14.797},
+  {"kind": "en", "sentence": 2, "start": 15.452, "end": 16.986},
+  {"kind": "target", "sentence": 3, "start": 18.102, "end": 20.039},
+  {"kind": "en", "sentence": 3, "start": 20.779, "end": 22.343},
+  {"kind": "target", "sentence": 4, "start": 23.551, "end": 25.345},
+  {"kind": "en", "sentence": 4, "start": 26.048, "end": 27.799},
+  {"kind": "target", "sentence": 5, "start": 28.861, "end": 31.319},
+  {"kind": "en", "sentence": 5, "start": 31.94, "end": 33.883}
+ ]
+}
