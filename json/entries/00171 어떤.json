@@ -65,10 +65,10 @@
       "sentences": [
         {
           "text": "어떤 사람이 그런 말을 해.",
-          "en": "Some people say that.",
+          "en": "Someone's saying that.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "어떤 사람이 그런 말을 해 means 'Someone (a certain person) says that,' not the generic 'Some people say that' (which would be 어떤 사람들은 그렇게 말해). Suggest translating it as 'Someone's saying that.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "어떤 때는 너무 좋아.",

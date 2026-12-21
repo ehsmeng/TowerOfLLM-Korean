@@ -19,36 +19,31 @@
           "register": "casual",
           "grammar_notes": [
             "noun.ppun"
-          ],
-          "review": "Spelling: hunspell (ko_KR) does not accept 너뿐이야 (suggests 너 뿐이야 / 눈약이야)."
+          ]
         },
         {
           "text": "나한테는 너뿐이야.",
           "en": "You're all I have.",
           "register": "casual",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 너뿐이야 (suggests 너 뿐이야 / 눈약이야)."
+          "grammar_notes": []
         },
         {
           "text": "우리 둘뿐이야.",
           "en": "It's just the two of us.",
           "register": "casual",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 둘뿐이야 (suggests 둘 뿐이야 / 술기운이야)."
+          "grammar_notes": []
         },
         {
           "text": "이거 하나뿐이에요.",
           "en": "There's only this one.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 하나뿐이에요 (suggests 하나 뿐이에요 / 한국인이에요)."
+          "grammar_notes": []
         },
         {
           "text": "그건 말뿐이에요.",
           "en": "That's all talk.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 말뿐이에요 (suggests 말문이에요 / 말 뿐이에요 / 막일꾼이에요)."
+          "grammar_notes": []
         },
         {
           "text": "내 일을 할 뿐이야.",
@@ -66,15 +61,13 @@
           "text": "넌 돈 생각뿐이야.",
           "en": "All you think about is money.",
           "register": "casual",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 생각뿐이야 (suggests 생각 뿐이야 / 딴생각이야)."
+          "grammar_notes": []
         },
         {
           "text": "집엔 엄마뿐이에요.",
           "en": "Only Mom is at home.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 엄마뿐이에요 (suggests 엄마 뿐이에요 / 작은엄마이에요)."
+          "grammar_notes": []
         },
         {
           "text": "친구는 민수뿐이야.",

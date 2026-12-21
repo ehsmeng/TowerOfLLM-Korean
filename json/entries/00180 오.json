@@ -67,8 +67,7 @@
           "text": "오, 정말요?",
           "en": "Oh, really?",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 정말요 (suggests 정말이 / 정말에 / 정말의)."
+          "grammar_notes": []
         },
         {
           "text": "오, 좋은 생각이에요.",
