@@ -49,11 +49,11 @@
           "grammar_notes": []
         },
         {
-          "text": "차에서 잠깐 있어.",
-          "en": "Wait in the car for a sec.",
+          "text": "차에 잠깐 있어.",
+          "en": "Stay in the car for a sec.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "With 있다, 'stay in a location' takes 에, so 차에 잠깐 있어 is more natural than 차에서 잠깐 있어."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "차가 문제야.",
@@ -63,10 +63,10 @@
         },
         {
           "text": "아빠 차로 가.",
-          "en": "Let's go in Dad's car.",
+          "en": "Go in Dad's car.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "아빠 차로 가 reads most naturally as an instruction ('Go in Dad's car') or as 'I'm going in Dad's car'. 'Let's go' would normally be 가자, so the translation is misleading."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "좋은 차예요.",
@@ -82,11 +82,12 @@
       "pos": "NOUN",
       "sentences": [
         {
-          "text": "무슨 차가 좋아?",
-          "en": "What kind of tea do you like?",
+          "text": "차 한 잔 줘.",
+          "en": "Give me a cup of tea.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "Out of context, 무슨 차가 좋아? would just as readily mean 'What kind of car do you like?'. It is the only sentence for the 'tea' meaning and does not clearly show that sense."
+          "ahead": true,
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         }
       ]
     }

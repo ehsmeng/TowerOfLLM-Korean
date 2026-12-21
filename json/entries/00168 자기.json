@@ -28,10 +28,10 @@
         },
         {
           "text": "그 사람은 자기 말만 해요.",
-          "en": "He only cares about what he has to say.",
+          "en": "He only ever talks about himself.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "자기 말만 해요 means 'He only talks about himself / only says what he wants to say', not 'only cares about what he has to say'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "민수는 자기 차로 와.",

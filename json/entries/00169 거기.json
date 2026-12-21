@@ -46,10 +46,10 @@
         },
         {
           "text": "거기에 있어요.",
-          "en": "It's over there.",
+          "en": "It's there.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "'Over there' corresponds to 저기, and the grammar note itself makes this distinction. 거기에 있어요 should be translated 'It's there.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "거기 잠깐 있어.",

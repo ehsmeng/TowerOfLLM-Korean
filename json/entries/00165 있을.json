@@ -53,10 +53,10 @@
         },
         {
           "text": "몇 시간 더 있을 거야?",
-          "en": "Are you staying a few more hours?",
+          "en": "How many more hours are you staying?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "In a question, 몇 normally means 'how many', so 몇 시간 더 있을 거야? is 'How many more hours are you staying?', not 'Are you staying a few more hours?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "여기 있을 수 있어요?",

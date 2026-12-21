@@ -33,12 +33,11 @@
           "grammar_notes": []
         },
         {
-          "text": "몇 분이에요?",
-          "en": "How many of you are there?",
+          "text": "모두 몇 사람이에요?",
+          "en": "How many people are there in all?",
           "register": "polite",
           "grammar_notes": [],
-          "review": "Staff speaking to customers would use the honorific 몇 분이세요?. 몇 분이에요? clashes with the honorific noun 분, and the note presents it as the restaurant phrase.",
-          "notes": "분 here is the polite word for people, as at a restaurant."
+          "notes": "분 here is the polite word for people, as at a restaurant. | repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "몇 사람이야?",
@@ -76,13 +75,6 @@
           "en": "Stay just a few more hours.",
           "register": "casual",
           "grammar_notes": []
-        },
-        {
-          "text": "여기 몇 사람 있어요.",
-          "en": "There are a few people here.",
-          "register": "polite",
-          "grammar_notes": [],
-          "review": "여기 몇 사람 있어요 sounds unnatural as a statement of 'a few people'; a native speaker would say something like 여기 사람이 몇 명 있어요."
         }
       ]
     }

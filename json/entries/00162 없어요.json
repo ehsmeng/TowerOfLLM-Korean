@@ -32,11 +32,11 @@
           "grammar_notes": []
         },
         {
-          "text": "문제 없어요.",
-          "en": "No problem.",
+          "text": "문제가 없어요.",
+          "en": "There's no problem.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "문제없다 is listed in the dictionary as a single adjective, so standard spacing is 문제없어요."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "엄마는 지금 집에 없어요.",
