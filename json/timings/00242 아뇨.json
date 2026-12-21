@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 242,
+ "audio": "00242 아뇨.mp3",
+ "audio_sha256": "248f766f96925a27c4fb27531334a0aa3c120ec81989bb121a8ff2d38e25f031",
+ "duration": 36.08,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.012, "end": 0.754},
+  {"kind": "target", "sentence": 0, "start": 2.467, "end": 3.512},
+  {"kind": "en", "sentence": 0, "start": 4.049, "end": 5.041},
+  {"kind": "target", "sentence": 1, "start": 6.201, "end": 7.366},
+  {"kind": "en", "sentence": 1, "start": 8.108, "end": 8.905},
+  {"kind": "target", "sentence": 2, "start": 10.129, "end": 11.435},
+  {"kind": "en", "sentence": 2, "start": 12.087, "end": 13.188},
+  {"kind": "target", "sentence": 3, "start": 14.293, "end": 15.656},
+  {"kind": "en", "sentence": 3, "start": 16.369, "end": 17.186},
+  {"kind": "target", "sentence": 4, "start": 18.279, "end": 19.779},
+  {"kind": "en", "sentence": 4, "start": 20.329, "end": 21.287},
+  {"kind": "target", "sentence": 5, "start": 22.354, "end": 23.409},
+  {"kind": "en", "sentence": 5, "start": 24.128, "end": 24.945},
+  {"kind": "target", "sentence": 6, "start": 26.19, "end": 28.314},
+  {"kind": "en", "sentence": 6, "start": 28.891, "end": 30.202},
+  {"kind": "target", "sentence": 7, "start": 31.269, "end": 33.306},
+  {"kind": "en", "sentence": 7, "start": 33.942, "end": 35.048}
+ ]
+}
