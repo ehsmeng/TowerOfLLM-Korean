@@ -62,10 +62,10 @@
         },
         {
           "text": "이제 그건 내 손에 있어.",
-          "en": "That's in my hands now.",
+          "en": "I've got it in my hand now.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "이제 그건 내 손에 있어 reads as a calque of the English idiom 'in my hands'; the figurative sense is normally 내 손에 달렸어. As written it only means the object is literally in my hand, so either make the translation literal ('I've got it in my hand now') or drop it."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         }
       ]
     }

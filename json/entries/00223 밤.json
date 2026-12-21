@@ -52,10 +52,10 @@
         },
         {
           "text": "너희 밤에 뭐 했어?",
-          "en": "What did you guys do last night?",
+          "en": "What did you guys do at night?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "밤에 alone means 'at night', not 'last night' (that would be 어젯밤에); translate as 'What did you guys do at night?' or change the Korean."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "밤이 너무 좋아.",

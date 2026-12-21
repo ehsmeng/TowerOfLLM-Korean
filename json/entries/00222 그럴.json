@@ -67,8 +67,7 @@
           "text": "그럴 마음 없어요.",
           "en": "I have no intention of doing that.",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "In 그럴 마음 없어요 and 그럴 시간 없어, 그럴 means 'do that', which comes from the verb 그러다, not the adjective 그렇다. The base/pos (그렇다, ADJ) only fits the 'be like that' uses; consider noting that the 'do that' sense is from 그러다 (VERB)."
+          "grammar_notes": []
         }
       ]
     }
