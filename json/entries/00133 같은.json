@@ -46,11 +46,11 @@
           "grammar_notes": []
         },
         {
-          "text": "우리는 같은 집에 있어요.",
-          "en": "We're in the same house.",
+          "text": "저도 같은 거 있어요.",
+          "en": "I have the same one too.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "'우리는 같은 집에 있어요' ('We're in the same house') only works in an odd context; a native speaker would say 같은 집에 살아요, so consider a different sentence, e.g. '우리는 같은 생각이에요.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "같은 생각이에요.",
