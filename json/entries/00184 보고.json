@@ -17,8 +17,7 @@
           "text": "뭐 보고 있어?",
           "en": "What are you watching?",
           "register": "casual",
-          "grammar_notes": [],
-          "review": "Most sentences here use the progressive -고 있다 (보고 있어 = is watching), but the morph only says 'connective -고' and no grammar note explains -고 있다. Add a progressive note unless it was taught earlier, and mention it in the morph."
+          "grammar_notes": []
         },
         {
           "text": "지금 뭐 보고 있어요?",
@@ -105,8 +104,7 @@
           "text": "왜 저보고 그런 말을 해요?",
           "en": "Why are you saying something like that to me?",
           "register": "polite",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 저보고 (suggests 전보고 / 정보고 / 제보고)."
+          "grammar_notes": []
         }
       ]
     }

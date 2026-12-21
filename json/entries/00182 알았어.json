@@ -105,10 +105,10 @@
         },
         {
           "text": "난 다 알았어.",
-          "en": "I knew it all along.",
+          "en": "I knew everything.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "난 다 알았어 means 'I knew everything / I figured it all out'. 다 means 'all', not 'all along', so the translation is misleading. Suggest 'I knew everything.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         }
       ]
     }

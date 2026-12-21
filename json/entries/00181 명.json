@@ -65,10 +65,10 @@
         },
         {
           "text": "몇 명 더 있어?",
-          "en": "Are there a few more people?",
+          "en": "How many more people are there?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "몇 명 더 있어? is most naturally read as 'How many more people are there?'; the yes/no reading 'Are there a few more people?' is possible but not the default. Suggest 'How many more people are there?'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "아이가 몇 명이에요?",

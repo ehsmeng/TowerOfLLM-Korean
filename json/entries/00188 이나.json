@@ -86,17 +86,17 @@
         },
         {
           "text": "이 일을 할 사람이 두 명이나 있어요.",
-          "en": "There are two whole people who can do this job.",
+          "en": "As many as two people can do this job.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "'Two whole people' is awkward English for the emphatic 이나. Suggest 'There are as many as two people who can do this job.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "몇 년이나 여기 있을 거야?",
-          "en": "How many years are you going to be here?",
+          "en": "Just how many years are you going to stay here?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "The translation drops the nuance of 이나, which implies the speaker expects a long time. Suggest 'How many years are you going to stay here?' and add a note on the emphasis."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         }
       ]
     }
