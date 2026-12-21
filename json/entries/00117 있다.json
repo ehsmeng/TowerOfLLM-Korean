@@ -40,11 +40,11 @@
           "grammar_notes": []
         },
         {
-          "text": "시간은 있다.",
+          "text": "시간이 있다.",
           "en": "There is time.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "'시간은 있다' uses contrastive 은, so it implies 'I do have time (at least)' rather than a neutral 'There is time'. Suggest translating it as 'There's time, at least' or using 시간이 있다."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "그녀에게는 다른 생각이 있다.",

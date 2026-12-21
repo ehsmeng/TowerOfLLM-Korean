@@ -40,11 +40,11 @@
           "grammar_notes": []
         },
         {
-          "text": "제 집은 서울에 있어요.",
-          "en": "My house is in Seoul.",
+          "text": "제 여자 친구는 서울에 있어요.",
+          "en": "My girlfriend is in Seoul.",
           "register": "polite",
           "grammar_notes": [],
-          "review": "For one's family home, Koreans say 저희 집 (or 우리 집) rather than 제 집, which sounds like a house the speaker personally owns. Consider replacing the sentence or adjusting the translation to 'The house I own is in Seoul'; the same applies to the pronoun.je_my example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "제 일이에요.",
