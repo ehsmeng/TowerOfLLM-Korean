@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 172,
+ "audio": "00172 널.mp3",
+ "audio_sha256": "38949e245a5ca1d3c63dc3119477913776ddc0afd157744859b1aafb4835498f",
+ "duration": 25.504,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.033, "end": 0.529},
+  {"kind": "target", "sentence": 0, "start": 2.15, "end": 3.325},
+  {"kind": "en", "sentence": 0, "start": 3.955, "end": 4.622},
+  {"kind": "target", "sentence": 1, "start": 5.879, "end": 6.745},
+  {"kind": "en", "sentence": 1, "start": 7.415, "end": 8.125},
+  {"kind": "target", "sentence": 2, "start": 9.239, "end": 10.295},
+  {"kind": "en", "sentence": 2, "start": 10.944, "end": 11.614},
+  {"kind": "target", "sentence": 3, "start": 12.774, "end": 13.865},
+  {"kind": "en", "sentence": 3, "start": 14.507, "end": 16.114},
+  {"kind": "target", "sentence": 4, "start": 17.353, "end": 18.527},
+  {"kind": "en", "sentence": 4, "start": 19.205, "end": 20.18},
+  {"kind": "target", "sentence": 5, "start": 21.43, "end": 22.883},
+  {"kind": "en", "sentence": 5, "start": 23.566, "end": 24.468}
+ ]
+}
