@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "ko",
+ "order": 141,
+ "audio": "00141 남자.mp3",
+ "audio_sha256": "dbf1e8f4d795961ea80b8199ea1ce9680296203f1306fd50b2667cbed3ebb8dd",
+ "duration": 37.783,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.098, "end": 0.575},
+  {"kind": "target", "sentence": 0, "start": 2.223, "end": 3.223},
+  {"kind": "en", "sentence": 0, "start": 3.906, "end": 4.678},
+  {"kind": "target", "sentence": 1, "start": 5.722, "end": 7.086},
+  {"kind": "en", "sentence": 1, "start": 7.706, "end": 8.753},
+  {"kind": "target", "sentence": 2, "start": 9.885, "end": 10.967},
+  {"kind": "en", "sentence": 2, "start": 11.593, "end": 12.746},
+  {"kind": "target", "sentence": 3, "start": 13.897, "end": 14.976},
+  {"kind": "en", "sentence": 3, "start": 15.543, "end": 16.697},
+  {"kind": "target", "sentence": 4, "start": 17.932, "end": 19.014},
+  {"kind": "en", "sentence": 4, "start": 19.638, "end": 20.428},
+  {"kind": "target", "sentence": 5, "start": 21.479, "end": 22.517},
+  {"kind": "en", "sentence": 5, "start": 23.196, "end": 24.174},
+  {"kind": "target", "sentence": 6, "start": 25.355, "end": 26.542},
+  {"kind": "en", "sentence": 6, "start": 27.224, "end": 28.192},
+  {"kind": "target", "sentence": 7, "start": 29.434, "end": 31.007},
+  {"kind": "en", "sentence": 7, "start": 31.572, "end": 32.426},
+  {"kind": "target", "sentence": 8, "start": 33.445, "end": 35.089},
+  {"kind": "en", "sentence": 8, "start": 35.766, "end": 36.726}
+ ]
+}
