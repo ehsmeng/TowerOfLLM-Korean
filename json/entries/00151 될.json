@@ -72,11 +72,11 @@
           "grammar_notes": []
         },
         {
-          "text": "그게 될 수 있어요?",
-          "en": "Is that possible?",
+          "text": "그게 될 거예요?",
+          "en": "Is that going to work?",
           "register": "polite",
           "grammar_notes": [],
-          "review": "'그게 될 수 있어요?' sounds stilted for 'Is that possible?'; natives would say '그게 돼요?' or '그게 될까요?'. Replace it or rephrase."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "될 때까지 해 봐.",

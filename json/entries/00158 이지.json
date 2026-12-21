@@ -47,15 +47,14 @@
           "text": "그럼, 내 친구들이지.",
           "en": "Of course, they're my friends.",
           "register": "casual",
-          "grammar_notes": [],
-          "review": "Spelling: hunspell (ko_KR) does not accept 친구들이지 (suggests 친 구들이지 / 친구 들이지 / 친구들인지)."
+          "grammar_notes": []
         },
         {
-          "text": "그 놈이지?",
-          "en": "It's that guy, isn't it?",
+          "text": "그 사람이지?",
+          "en": "It's that person, isn't it?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "그놈 ('that guy') is a single word in standard spelling, so it should be written without a space: '그놈이지?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "누구 돈이지?",

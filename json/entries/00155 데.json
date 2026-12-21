@@ -22,10 +22,10 @@
         },
         {
           "text": "어디 좋은 데 있어요?",
-          "en": "Is there a good place around here?",
+          "en": "Is there a good place somewhere?",
           "register": "polite",
           "grammar_notes": [],
-          "review": "Here 어디 means 'anywhere/somewhere', not 'around here'; better: 'Do you know a good place (anywhere)?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "이런 데서 뭐 해?",
@@ -40,11 +40,11 @@
           "grammar_notes": []
         },
         {
-          "text": "집 같은 데는 없어.",
+          "text": "집만 한 데가 없어.",
           "en": "There's no place like home.",
           "register": "casual",
           "grammar_notes": [],
-          "review": "'집 같은 데는 없어' doesn't carry the set-phrase force of 'There's no place like home' (Korean says 집만 한 곳은 없다); a literal gloss like 'There's no place like home (nowhere is like home)' or a different sentence would be safer."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "다른 데 가 봐.",

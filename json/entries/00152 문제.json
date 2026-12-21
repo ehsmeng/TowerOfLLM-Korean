@@ -81,10 +81,10 @@
       "sentences": [
         {
           "text": "이 문제 알아?",
-          "en": "Do you know this question?",
+          "en": "Do you know how to solve this one?",
           "register": "casual",
           "grammar_notes": [],
-          "review": "'Do you know this question?' is unnatural English and misses the sense; 이 문제 알아? means 'Do you know (how to solve) this one?'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-21)"
         },
         {
           "text": "이 문제 좀 봐 줘.",
