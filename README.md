@@ -7,7 +7,7 @@ course), so you can read and listen from the first page. Both casual and
 polite Korean are taught, and every sentence says which one it is.
 
 > **Status: in progress.** The first 250 words have their entries, book
-> and audio. A 1,000-word book may follow. The word list ([`json/words.json`](json/words.json)) already ranks 5,000 forms
+> and audio. Further books of 250 words may follow. The word list ([`json/words.json`](json/words.json)) already ranks 5,000 forms
 > in learning order.
 
 - **Book:** `first 250 korean words.pdf` — the course as one printable PDF,
