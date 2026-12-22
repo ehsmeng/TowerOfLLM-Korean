@@ -97,5 +97,9 @@ issues on the [hub repo](https://github.com/ehsmeng/TowerOfLLM/issues).
   Korean voice is based on recordings from
   [Google FLEURS](https://huggingface.co/datasets/google/fleurs), licensed
   under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **The audio is synthetic.** No person recorded this course: the Korean voice
+  was made by imitating a short reference recording of a real speaker
+  (credited above), and the English lines use Chatterbox's built-in voice. No
+  speaker endorses this project or is affiliated with it.
 - The tools that generate the course are MIT-licensed, in
   [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
