@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 195,
  "audio": "00195 인데.mp3",
@@ -7,18 +7,18 @@
  "duration": 34.858,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.085, "end": 0.746},
-  {"kind": "target", "sentence": 0, "start": 2.393, "end": 4.276},
-  {"kind": "en", "sentence": 0, "start": 4.912, "end": 6.621},
-  {"kind": "target", "sentence": 1, "start": 7.804, "end": 9.553},
-  {"kind": "en", "sentence": 1, "start": 10.108, "end": 12.06},
-  {"kind": "target", "sentence": 2, "start": 13.081, "end": 14.797},
-  {"kind": "en", "sentence": 2, "start": 15.452, "end": 16.986},
-  {"kind": "target", "sentence": 3, "start": 18.102, "end": 20.039},
-  {"kind": "en", "sentence": 3, "start": 20.779, "end": 22.343},
-  {"kind": "target", "sentence": 4, "start": 23.551, "end": 25.345},
-  {"kind": "en", "sentence": 4, "start": 26.048, "end": 27.799},
-  {"kind": "target", "sentence": 5, "start": 28.861, "end": 31.319},
-  {"kind": "en", "sentence": 5, "start": 31.94, "end": 33.883}
+  {"kind": "head", "start": 0.085, "end": 0.746, "text": "인데"},
+  {"kind": "target", "sentence": 0, "start": 2.393, "end": 4.276, "text": "제 친구인데 이름이 유나예요."},
+  {"kind": "en", "sentence": 0, "start": 4.912, "end": 6.621, "text": "She's my friend, and her name is Yuna."},
+  {"kind": "target", "sentence": 1, "start": 7.804, "end": 9.553, "text": "이거 엄마 차인데 괜찮아?"},
+  {"kind": "en", "sentence": 1, "start": 10.108, "end": 12.06, "text": "This is Mom's car. Is that okay?"},
+  {"kind": "target", "sentence": 2, "start": 13.081, "end": 14.797, "text": "좋은 사람인데 돈이 없어."},
+  {"kind": "en", "sentence": 2, "start": 15.452, "end": 16.986, "text": "He's a good person, but he has no money."},
+  {"kind": "target", "sentence": 3, "start": 18.102, "end": 20.039, "text": "지금 얘기 중인데, 잠깐만."},
+  {"kind": "en", "sentence": 3, "start": 20.779, "end": 22.343, "text": "I'm in the middle of talking, so hold on."},
+  {"kind": "target", "sentence": 4, "start": 23.551, "end": 25.345, "text": "그건 사실인데 문제가 있어."},
+  {"kind": "en", "sentence": 4, "start": 26.048, "end": 27.799, "text": "That's true, but there's a problem."},
+  {"kind": "target", "sentence": 5, "start": 28.861, "end": 31.319, "text": "제 이름은 민수인데, 이름이 뭐예요?"},
+  {"kind": "en", "sentence": 5, "start": 31.94, "end": 33.883, "text": "My name is Minsu. What's your name?"}
  ]
 }

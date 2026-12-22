@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 129,
  "audio": "00129 그것.mp3",
@@ -7,18 +7,18 @@
  "duration": 24.672,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.022, "end": 0.361},
-  {"kind": "target", "sentence": 0, "start": 1.983, "end": 3.203},
-  {"kind": "en", "sentence": 0, "start": 3.816, "end": 4.626},
-  {"kind": "target", "sentence": 1, "start": 5.755, "end": 6.933},
-  {"kind": "en", "sentence": 1, "start": 7.529, "end": 8.271},
-  {"kind": "target", "sentence": 2, "start": 9.45, "end": 10.579},
-  {"kind": "en", "sentence": 2, "start": 11.191, "end": 11.993},
-  {"kind": "target", "sentence": 3, "start": 13.198, "end": 14.425},
-  {"kind": "en", "sentence": 3, "start": 15.074, "end": 15.868},
-  {"kind": "target", "sentence": 4, "start": 16.994, "end": 17.931},
-  {"kind": "en", "sentence": 4, "start": 18.692, "end": 19.479},
-  {"kind": "target", "sentence": 5, "start": 20.635, "end": 22.071},
-  {"kind": "en", "sentence": 5, "start": 22.712, "end": 23.583}
+  {"kind": "head", "start": 0.022, "end": 0.361, "text": "그것"},
+  {"kind": "target", "sentence": 0, "start": 1.983, "end": 3.203, "text": "그것이 내 생각이다."},
+  {"kind": "en", "sentence": 0, "start": 3.816, "end": 4.626, "text": "That is my thought."},
+  {"kind": "target", "sentence": 1, "start": 5.755, "end": 6.933, "text": "그것은 제 거예요."},
+  {"kind": "en", "sentence": 1, "start": 7.529, "end": 8.271, "text": "That is mine."},
+  {"kind": "target", "sentence": 2, "start": 9.45, "end": 10.579, "text": "그것 때문이에요."},
+  {"kind": "en", "sentence": 2, "start": 11.191, "end": 11.993, "text": "It's because of that."},
+  {"kind": "target", "sentence": 3, "start": 13.198, "end": 14.425, "text": "그것도 할 수 있어요?"},
+  {"kind": "en", "sentence": 3, "start": 15.074, "end": 15.868, "text": "Can you do that too?"},
+  {"kind": "target", "sentence": 4, "start": 16.994, "end": 17.931, "text": "그것만 있어."},
+  {"kind": "en", "sentence": 4, "start": 18.692, "end": 19.479, "text": "There's only that."},
+  {"kind": "target", "sentence": 5, "start": 20.635, "end": 22.071, "text": "그것은 그녀의 일이다."},
+  {"kind": "en", "sentence": 5, "start": 22.712, "end": 23.583, "text": "That is her work."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 79,
  "audio": "00079 걸.mp3",
@@ -7,18 +7,18 @@
  "duration": 26.239,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.414},
-  {"kind": "target", "sentence": 0, "start": 2.152, "end": 3.336},
-  {"kind": "en", "sentence": 0, "start": 3.972, "end": 5.021},
-  {"kind": "target", "sentence": 1, "start": 6.04, "end": 7.232},
-  {"kind": "en", "sentence": 1, "start": 7.781, "end": 8.54},
-  {"kind": "target", "sentence": 2, "start": 9.612, "end": 10.601},
-  {"kind": "en", "sentence": 2, "start": 11.319, "end": 12.295},
-  {"kind": "target", "sentence": 3, "start": 13.416, "end": 15.15},
-  {"kind": "en", "sentence": 3, "start": 15.914, "end": 16.776},
-  {"kind": "target", "sentence": 4, "start": 17.781, "end": 18.539},
-  {"kind": "en", "sentence": 4, "start": 19.198, "end": 20.366},
-  {"kind": "target", "sentence": 5, "start": 21.494, "end": 23.221},
-  {"kind": "en", "sentence": 5, "start": 23.838, "end": 25.223}
+  {"kind": "head", "start": 0.0, "end": 0.414, "text": "걸"},
+  {"kind": "target", "sentence": 0, "start": 2.152, "end": 3.336, "text": "할 수 있는 걸 해."},
+  {"kind": "en", "sentence": 0, "start": 3.972, "end": 5.021, "text": "Do what you can."},
+  {"kind": "target", "sentence": 1, "start": 6.04, "end": 7.232, "text": "엄마가 한 걸 봐."},
+  {"kind": "en", "sentence": 1, "start": 7.781, "end": 8.54, "text": "Look at what Mom did."},
+  {"kind": "target", "sentence": 2, "start": 9.612, "end": 10.601, "text": "여기 있는 걸 봐."},
+  {"kind": "en", "sentence": 2, "start": 11.319, "end": 12.295, "text": "Look at what's here."},
+  {"kind": "target", "sentence": 3, "start": 13.416, "end": 15.15, "text": "제가 할 수 있는 걸 할 거예요."},
+  {"kind": "en", "sentence": 3, "start": 15.914, "end": 16.776, "text": "I'll do what I can."},
+  {"kind": "target", "sentence": 4, "start": 17.781, "end": 18.539, "text": "내 걸 왜 봐?"},
+  {"kind": "en", "sentence": 4, "start": 19.198, "end": 20.366, "text": "Why are you looking at mine?"},
+  {"kind": "target", "sentence": 5, "start": 21.494, "end": 23.221, "text": "현우는 할 수 있는 걸 다 해요."},
+  {"kind": "en", "sentence": 5, "start": 23.838, "end": 25.223, "text": "Hyunwoo does everything he can."}
  ]
 }

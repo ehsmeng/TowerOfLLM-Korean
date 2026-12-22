@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 26,
  "audio": "00026 내.mp3",
@@ -7,16 +7,16 @@
  "duration": 18.821,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.455},
-  {"kind": "target", "sentence": 0, "start": 2.212, "end": 3.772},
-  {"kind": "en", "sentence": 0, "start": 4.493, "end": 5.092},
-  {"kind": "target", "sentence": 1, "start": 6.167, "end": 6.93},
-  {"kind": "en", "sentence": 1, "start": 7.615, "end": 8.347},
-  {"kind": "target", "sentence": 2, "start": 9.402, "end": 9.917},
-  {"kind": "en", "sentence": 2, "start": 10.628, "end": 11.255},
-  {"kind": "target", "sentence": 3, "start": 12.327, "end": 12.839},
-  {"kind": "en", "sentence": 3, "start": 13.542, "end": 14.37},
-  {"kind": "target", "sentence": 4, "start": 15.557, "end": 16.229},
-  {"kind": "en", "sentence": 4, "start": 16.862, "end": 17.873}
+  {"kind": "head", "start": 0.0, "end": 0.455, "text": "내"},
+  {"kind": "target", "sentence": 0, "start": 2.212, "end": 3.772, "text": "너는 내 사람이야."},
+  {"kind": "en", "sentence": 0, "start": 4.493, "end": 5.092, "text": "You're mine."},
+  {"kind": "target", "sentence": 1, "start": 6.167, "end": 6.93, "text": "엄마가 내."},
+  {"kind": "en", "sentence": 1, "start": 7.615, "end": 8.347, "text": "Mom's paying."},
+  {"kind": "target", "sentence": 2, "start": 9.402, "end": 9.917, "text": "나도 내."},
+  {"kind": "en", "sentence": 2, "start": 10.628, "end": 11.255, "text": "I'll pay too."},
+  {"kind": "target", "sentence": 3, "start": 12.327, "end": 12.839, "text": "너 안 내?"},
+  {"kind": "en", "sentence": 3, "start": 13.542, "end": 14.37, "text": "Aren't you paying?"},
+  {"kind": "target", "sentence": 4, "start": 15.557, "end": 16.229, "text": "왜 안 내?"},
+  {"kind": "en", "sentence": 4, "start": 16.862, "end": 17.873, "text": "Why aren't you paying?"}
  ]
 }

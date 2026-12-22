@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 150,
  "audio": "00150 놈.mp3",
@@ -7,18 +7,18 @@
  "duration": 27.931,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.006, "end": 0.376},
-  {"kind": "target", "sentence": 0, "start": 2.024, "end": 3.001},
-  {"kind": "en", "sentence": 0, "start": 3.665, "end": 4.35},
-  {"kind": "target", "sentence": 1, "start": 5.392, "end": 7.201},
-  {"kind": "en", "sentence": 1, "start": 7.816, "end": 9.264},
-  {"kind": "target", "sentence": 2, "start": 10.452, "end": 11.391},
-  {"kind": "en", "sentence": 2, "start": 12.05, "end": 13.059},
-  {"kind": "target", "sentence": 3, "start": 14.185, "end": 15.727},
-  {"kind": "en", "sentence": 3, "start": 16.385, "end": 17.744},
-  {"kind": "target", "sentence": 4, "start": 18.973, "end": 20.09},
-  {"kind": "en", "sentence": 4, "start": 20.738, "end": 22.164},
-  {"kind": "target", "sentence": 5, "start": 23.507, "end": 25.014},
-  {"kind": "en", "sentence": 5, "start": 25.575, "end": 26.997}
+  {"kind": "head", "start": 0.006, "end": 0.376, "text": "놈"},
+  {"kind": "target", "sentence": 0, "start": 2.024, "end": 3.001, "text": "좋은 놈이야."},
+  {"kind": "en", "sentence": 0, "start": 3.665, "end": 4.35, "text": "He's a good guy."},
+  {"kind": "target", "sentence": 1, "start": 5.392, "end": 7.201, "text": "현우는 진짜 좋은 놈이야."},
+  {"kind": "en", "sentence": 1, "start": 7.816, "end": 9.264, "text": "Hyunwoo is a really good guy."},
+  {"kind": "target", "sentence": 2, "start": 10.452, "end": 11.391, "text": "그런 놈 아니야."},
+  {"kind": "en", "sentence": 2, "start": 12.05, "end": 13.059, "text": "He's not that kind of guy."},
+  {"kind": "target", "sentence": 3, "start": 14.185, "end": 15.727, "text": "그런 놈하고 왜 같이 있어?"},
+  {"kind": "en", "sentence": 3, "start": 16.385, "end": 17.744, "text": "Why are you hanging around a guy like that?"},
+  {"kind": "target", "sentence": 4, "start": 18.973, "end": 20.09, "text": "다 같은 놈들이야."},
+  {"kind": "en", "sentence": 4, "start": 20.738, "end": 22.164, "text": "They're all the same kind of jerks."},
+  {"kind": "target", "sentence": 5, "start": 23.507, "end": 25.014, "text": "어떻게 그런 놈이 있어?"},
+  {"kind": "en", "sentence": 5, "start": 25.575, "end": 26.997, "text": "How can a guy like that exist?"}
  ]
 }

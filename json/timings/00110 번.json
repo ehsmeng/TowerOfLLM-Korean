@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 110,
  "audio": "00110 번.mp3",
@@ -7,20 +7,20 @@
  "duration": 29.148,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.102, "end": 0.409},
-  {"kind": "target", "sentence": 0, "start": 2.138, "end": 3.161},
-  {"kind": "en", "sentence": 0, "start": 3.749, "end": 4.577},
-  {"kind": "target", "sentence": 1, "start": 5.624, "end": 6.689},
-  {"kind": "en", "sentence": 1, "start": 7.318, "end": 8.3},
-  {"kind": "target", "sentence": 2, "start": 9.352, "end": 10.382},
-  {"kind": "en", "sentence": 2, "start": 10.987, "end": 11.832},
-  {"kind": "target", "sentence": 3, "start": 12.765, "end": 14.071},
-  {"kind": "en", "sentence": 3, "start": 14.646, "end": 15.732},
-  {"kind": "target", "sentence": 4, "start": 16.975, "end": 18.138},
-  {"kind": "en", "sentence": 4, "start": 18.749, "end": 19.634},
-  {"kind": "target", "sentence": 5, "start": 20.828, "end": 21.888},
-  {"kind": "en", "sentence": 5, "start": 22.644, "end": 23.933},
-  {"kind": "target", "sentence": 6, "start": 25.023, "end": 26.055},
-  {"kind": "en", "sentence": 6, "start": 26.714, "end": 28.104}
+  {"kind": "head", "start": 0.102, "end": 0.409, "text": "번"},
+  {"kind": "target", "sentence": 0, "start": 2.138, "end": 3.161, "text": "한 번 더 해."},
+  {"kind": "en", "sentence": 0, "start": 3.749, "end": 4.577, "text": "Do it one more time."},
+  {"kind": "target", "sentence": 1, "start": 5.624, "end": 6.689, "text": "한 번만 더 해요."},
+  {"kind": "en", "sentence": 1, "start": 7.318, "end": 8.3, "text": "Just one more time, please."},
+  {"kind": "target", "sentence": 2, "start": 9.352, "end": 10.382, "text": "한 번도 없어."},
+  {"kind": "en", "sentence": 2, "start": 10.987, "end": 11.832, "text": "Not even once."},
+  {"kind": "target", "sentence": 3, "start": 12.765, "end": 14.071, "text": "한 번 더 봐."},
+  {"kind": "en", "sentence": 3, "start": 14.646, "end": 15.732, "text": "Look one more time."},
+  {"kind": "target", "sentence": 4, "start": 16.975, "end": 18.138, "text": "제가 일 번이에요."},
+  {"kind": "en", "sentence": 4, "start": 18.749, "end": 19.634, "text": "I'm number one."},
+  {"kind": "target", "sentence": 5, "start": 20.828, "end": 21.888, "text": "일 번은 지수야."},
+  {"kind": "en", "sentence": 5, "start": 22.644, "end": 23.933, "text": "Number one is Jisu."},
+  {"kind": "target", "sentence": 6, "start": 25.023, "end": 26.055, "text": "현우가 일 번이야?"},
+  {"kind": "en", "sentence": 6, "start": 26.714, "end": 28.104, "text": "Is Hyeonu number one?"}
  ]
 }

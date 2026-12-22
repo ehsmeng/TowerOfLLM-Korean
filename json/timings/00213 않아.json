@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 213,
  "audio": "00213 않아.mp3",
@@ -7,18 +7,18 @@
  "duration": 28.565,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.011, "end": 0.475},
-  {"kind": "target", "sentence": 0, "start": 2.188, "end": 3.532},
-  {"kind": "en", "sentence": 0, "start": 4.225, "end": 5.308},
-  {"kind": "target", "sentence": 1, "start": 6.56, "end": 7.882},
-  {"kind": "en", "sentence": 1, "start": 8.644, "end": 10.021},
-  {"kind": "target", "sentence": 2, "start": 11.111, "end": 12.673},
-  {"kind": "en", "sentence": 2, "start": 13.349, "end": 13.988},
-  {"kind": "target", "sentence": 3, "start": 15.191, "end": 16.646},
-  {"kind": "en", "sentence": 3, "start": 17.338, "end": 18.687},
-  {"kind": "target", "sentence": 4, "start": 19.721, "end": 20.879},
-  {"kind": "en", "sentence": 4, "start": 21.509, "end": 22.459},
-  {"kind": "target", "sentence": 5, "start": 23.484, "end": 25.187},
-  {"kind": "en", "sentence": 5, "start": 25.88, "end": 27.615}
+  {"kind": "head", "start": 0.011, "end": 0.475, "text": "않아"},
+  {"kind": "target", "sentence": 0, "start": 2.188, "end": 3.532, "text": "난 그런 말 하지 않아."},
+  {"kind": "en", "sentence": 0, "start": 4.225, "end": 5.308, "text": "I don't say things like that."},
+  {"kind": "target", "sentence": 1, "start": 6.56, "end": 7.882, "text": "왜 아무 말도 하지 않아?"},
+  {"kind": "en", "sentence": 1, "start": 8.644, "end": 10.021, "text": "Why aren't you saying anything?"},
+  {"kind": "target", "sentence": 2, "start": 11.111, "end": 12.673, "text": "그 사람은 일을 하지 않아."},
+  {"kind": "en", "sentence": 2, "start": 13.349, "end": 13.988, "text": "He doesn't work."},
+  {"kind": "target", "sentence": 3, "start": 15.191, "end": 16.646, "text": "다시는 그런 일 하지 않아."},
+  {"kind": "en", "sentence": 3, "start": 17.338, "end": 18.687, "text": "I'm never doing that kind of thing again."},
+  {"kind": "target", "sentence": 4, "start": 19.721, "end": 20.879, "text": "지금은 하지 않아."},
+  {"kind": "en", "sentence": 4, "start": 21.509, "end": 22.459, "text": "I'm not doing it now."},
+  {"kind": "target", "sentence": 5, "start": 23.484, "end": 25.187, "text": "마음에 없는 말은 하지 않아."},
+  {"kind": "en", "sentence": 5, "start": 25.88, "end": 27.615, "text": "I don't say things I don't mean."}
  ]
 }

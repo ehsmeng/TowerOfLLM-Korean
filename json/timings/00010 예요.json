@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 10,
  "audio": "00010 예요.mp3",
@@ -7,20 +7,20 @@
  "duration": 24.04,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.466},
-  {"kind": "target", "sentence": 0, "start": 2.266, "end": 3.134},
-  {"kind": "en", "sentence": 0, "start": 3.867, "end": 4.399},
-  {"kind": "target", "sentence": 1, "start": 5.556, "end": 6.244},
-  {"kind": "en", "sentence": 1, "start": 6.868, "end": 7.476},
-  {"kind": "target", "sentence": 2, "start": 8.595, "end": 9.281},
-  {"kind": "en", "sentence": 2, "start": 9.962, "end": 10.439},
-  {"kind": "target", "sentence": 3, "start": 11.621, "end": 12.36},
-  {"kind": "en", "sentence": 3, "start": 12.99, "end": 13.513},
-  {"kind": "target", "sentence": 4, "start": 14.659, "end": 15.335},
-  {"kind": "en", "sentence": 4, "start": 15.945, "end": 16.496},
-  {"kind": "target", "sentence": 5, "start": 17.576, "end": 18.344},
-  {"kind": "en", "sentence": 5, "start": 19.062, "end": 19.834},
-  {"kind": "target", "sentence": 6, "start": 20.998, "end": 21.761},
-  {"kind": "en", "sentence": 6, "start": 22.338, "end": 22.949}
+  {"kind": "head", "start": 0.0, "end": 0.466, "text": "예요"},
+  {"kind": "target", "sentence": 0, "start": 2.266, "end": 3.134, "text": "유나예요."},
+  {"kind": "en", "sentence": 0, "start": 3.867, "end": 4.399, "text": "I'm Yuna."},
+  {"kind": "target", "sentence": 1, "start": 5.556, "end": 6.244, "text": "뭐예요?"},
+  {"kind": "en", "sentence": 1, "start": 6.868, "end": 7.476, "text": "What is it?"},
+  {"kind": "target", "sentence": 2, "start": 8.595, "end": 9.281, "text": "여기예요."},
+  {"kind": "en", "sentence": 2, "start": 9.962, "end": 10.439, "text": "It's here."},
+  {"kind": "target", "sentence": 3, "start": 11.621, "end": 12.36, "text": "여기예요?"},
+  {"kind": "en", "sentence": 3, "start": 12.99, "end": 13.513, "text": "Is it here?"},
+  {"kind": "target", "sentence": 4, "start": 14.659, "end": 15.335, "text": "우리예요."},
+  {"kind": "en", "sentence": 4, "start": 15.945, "end": 16.496, "text": "It's us."},
+  {"kind": "target", "sentence": 5, "start": 17.576, "end": 18.344, "text": "민수예요?"},
+  {"kind": "en", "sentence": 5, "start": 19.062, "end": 19.834, "text": "Is it Minsu?"},
+  {"kind": "target", "sentence": 6, "start": 20.998, "end": 21.761, "text": "지수예요."},
+  {"kind": "en", "sentence": 6, "start": 22.338, "end": 22.949, "text": "It's Jisu."}
  ]
 }

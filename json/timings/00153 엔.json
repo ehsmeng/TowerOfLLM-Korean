@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 153,
  "audio": "00153 엔.mp3",
@@ -7,20 +7,20 @@
  "duration": 30.322,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.01, "end": 0.296},
-  {"kind": "target", "sentence": 0, "start": 1.95, "end": 3.087},
-  {"kind": "en", "sentence": 0, "start": 3.708, "end": 4.661},
-  {"kind": "target", "sentence": 1, "start": 5.843, "end": 6.782},
-  {"kind": "en", "sentence": 1, "start": 7.38, "end": 8.146},
-  {"kind": "target", "sentence": 2, "start": 9.309, "end": 10.605},
-  {"kind": "en", "sentence": 2, "start": 11.309, "end": 12.407},
-  {"kind": "target", "sentence": 3, "start": 13.506, "end": 14.807},
-  {"kind": "en", "sentence": 3, "start": 15.488, "end": 16.571},
-  {"kind": "target", "sentence": 4, "start": 17.63, "end": 19.131},
-  {"kind": "en", "sentence": 4, "start": 19.797, "end": 21.021},
-  {"kind": "target", "sentence": 5, "start": 22.232, "end": 23.512},
-  {"kind": "en", "sentence": 5, "start": 24.206, "end": 25.235},
-  {"kind": "target", "sentence": 6, "start": 26.435, "end": 27.759},
-  {"kind": "en", "sentence": 6, "start": 28.364, "end": 29.331}
+  {"kind": "head", "start": 0.01, "end": 0.296, "text": "엔"},
+  {"kind": "target", "sentence": 0, "start": 1.95, "end": 3.087, "text": "집엔 아무도 없어."},
+  {"kind": "en", "sentence": 0, "start": 3.708, "end": 4.661, "text": "There's nobody at home."},
+  {"kind": "target", "sentence": 1, "start": 5.843, "end": 6.782, "text": "여기엔 없어."},
+  {"kind": "en", "sentence": 1, "start": 7.38, "end": 8.146, "text": "It's not here."},
+  {"kind": "target", "sentence": 2, "start": 9.309, "end": 10.605, "text": "서울엔 친구가 있어."},
+  {"kind": "en", "sentence": 2, "start": 11.309, "end": 12.407, "text": "I have a friend in Seoul."},
+  {"kind": "target", "sentence": 3, "start": 13.506, "end": 14.807, "text": "부산엔 엄마가 있어요."},
+  {"kind": "en", "sentence": 3, "start": 15.488, "end": 16.571, "text": "My mom is in Busan."},
+  {"kind": "target", "sentence": 4, "start": 17.63, "end": 19.131, "text": "지금 집엔 아빠만 있어."},
+  {"kind": "en", "sentence": 4, "start": 19.797, "end": 21.021, "text": "Only Dad is at home right now."},
+  {"kind": "target", "sentence": 5, "start": 22.232, "end": 23.512, "text": "여기엔 문제가 없어."},
+  {"kind": "en", "sentence": 5, "start": 24.206, "end": 25.235, "text": "There's no problem here."},
+  {"kind": "target", "sentence": 6, "start": 26.435, "end": 27.759, "text": "그 집엔 뭐가 있어?"},
+  {"kind": "en", "sentence": 6, "start": 28.364, "end": 29.331, "text": "What's in that house?"}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 3,
  "audio": "00003 여기.mp3",
@@ -7,18 +7,18 @@
  "duration": 21.827,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.541},
-  {"kind": "target", "sentence": 0, "start": 2.272, "end": 2.765},
-  {"kind": "en", "sentence": 0, "start": 3.407, "end": 3.756},
-  {"kind": "target", "sentence": 1, "start": 4.91, "end": 5.667},
-  {"kind": "en", "sentence": 1, "start": 6.204, "end": 6.681},
-  {"kind": "target", "sentence": 2, "start": 7.862, "end": 8.516},
-  {"kind": "en", "sentence": 2, "start": 9.172, "end": 9.695},
-  {"kind": "target", "sentence": 3, "start": 10.855, "end": 11.56},
-  {"kind": "en", "sentence": 3, "start": 12.181, "end": 12.874},
-  {"kind": "target", "sentence": 4, "start": 14.021, "end": 15.038},
-  {"kind": "en", "sentence": 4, "start": 15.725, "end": 16.582},
-  {"kind": "target", "sentence": 5, "start": 17.708, "end": 19.053},
-  {"kind": "en", "sentence": 5, "start": 19.746, "end": 20.753}
+  {"kind": "head", "start": 0.0, "end": 0.541, "text": "여기"},
+  {"kind": "target", "sentence": 0, "start": 2.272, "end": 2.765, "text": "여기?"},
+  {"kind": "en", "sentence": 0, "start": 3.407, "end": 3.756, "text": "Here?"},
+  {"kind": "target", "sentence": 1, "start": 4.91, "end": 5.667, "text": "여기야."},
+  {"kind": "en", "sentence": 1, "start": 6.204, "end": 6.681, "text": "It's here."},
+  {"kind": "target", "sentence": 2, "start": 7.862, "end": 8.516, "text": "여기야?"},
+  {"kind": "en", "sentence": 2, "start": 9.172, "end": 9.695, "text": "Is it here?"},
+  {"kind": "target", "sentence": 3, "start": 10.855, "end": 11.56, "text": "나 여기!"},
+  {"kind": "en", "sentence": 3, "start": 12.181, "end": 12.874, "text": "I'm over here!"},
+  {"kind": "target", "sentence": 4, "start": 14.021, "end": 15.038, "text": "야, 여기야!"},
+  {"kind": "en", "sentence": 4, "start": 15.725, "end": 16.582, "text": "Hey, over here!"},
+  {"kind": "target", "sentence": 5, "start": 17.708, "end": 19.053, "text": "지수야, 여기야."},
+  {"kind": "en", "sentence": 5, "start": 19.746, "end": 20.753, "text": "Jisu, it's over here."}
  ]
 }

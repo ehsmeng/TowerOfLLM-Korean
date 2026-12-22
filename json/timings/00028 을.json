@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 28,
  "audio": "00028 을.mp3",
@@ -7,8 +7,8 @@
  "duration": 5.764,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.535},
-  {"kind": "target", "sentence": 0, "start": 2.087, "end": 2.885},
-  {"kind": "en", "sentence": 0, "start": 3.586, "end": 4.66}
+  {"kind": "head", "start": 0.0, "end": 0.535, "text": "을"},
+  {"kind": "target", "sentence": 0, "start": 2.087, "end": 2.885, "text": "서울을 왜 가?"},
+  {"kind": "en", "sentence": 0, "start": 3.586, "end": 4.66, "text": "Why are you going to Seoul?"}
  ]
 }

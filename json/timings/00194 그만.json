@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 194,
  "audio": "00194 그만.mp3",
@@ -7,18 +7,18 @@
  "duration": 21.298,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.103, "end": 0.566},
-  {"kind": "target", "sentence": 0, "start": 2.243, "end": 2.712},
-  {"kind": "en", "sentence": 0, "start": 3.256, "end": 3.465},
-  {"kind": "target", "sentence": 1, "start": 4.622, "end": 5.339},
-  {"kind": "en", "sentence": 1, "start": 5.914, "end": 6.568},
-  {"kind": "target", "sentence": 2, "start": 7.768, "end": 8.736},
-  {"kind": "en", "sentence": 2, "start": 9.398, "end": 9.873},
-  {"kind": "target", "sentence": 3, "start": 11.12, "end": 11.979},
-  {"kind": "en", "sentence": 3, "start": 12.686, "end": 13.322},
-  {"kind": "target", "sentence": 4, "start": 14.519, "end": 15.175},
-  {"kind": "en", "sentence": 4, "start": 15.722, "end": 16.338},
-  {"kind": "target", "sentence": 5, "start": 17.475, "end": 18.708},
-  {"kind": "en", "sentence": 5, "start": 19.31, "end": 20.327}
+  {"kind": "head", "start": 0.103, "end": 0.566, "text": "그만"},
+  {"kind": "target", "sentence": 0, "start": 2.243, "end": 2.712, "text": "그만!"},
+  {"kind": "en", "sentence": 0, "start": 3.256, "end": 3.465, "text": "Stop!"},
+  {"kind": "target", "sentence": 1, "start": 4.622, "end": 5.339, "text": "이제 그만."},
+  {"kind": "en", "sentence": 1, "start": 5.914, "end": 6.568, "text": "That's enough now."},
+  {"kind": "target", "sentence": 2, "start": 7.768, "end": 8.736, "text": "그만 좀 해."},
+  {"kind": "en", "sentence": 2, "start": 9.398, "end": 9.873, "text": "Cut it out."},
+  {"kind": "target", "sentence": 3, "start": 11.12, "end": 11.979, "text": "그만 좀 해요."},
+  {"kind": "en", "sentence": 3, "start": 12.686, "end": 13.322, "text": "Please stop it."},
+  {"kind": "target", "sentence": 4, "start": 14.519, "end": 15.175, "text": "그만 봐."},
+  {"kind": "en", "sentence": 4, "start": 15.722, "end": 16.338, "text": "Stop looking."},
+  {"kind": "target", "sentence": 5, "start": 17.475, "end": 18.708, "text": "그 얘기는 그만."},
+  {"kind": "en", "sentence": 5, "start": 19.31, "end": 20.327, "text": "Enough of that topic."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 33,
  "audio": "00033 를.mp3",
@@ -7,18 +7,18 @@
  "duration": 23.206,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.024, "end": 0.615},
-  {"kind": "target", "sentence": 0, "start": 2.231, "end": 2.989},
-  {"kind": "en", "sentence": 0, "start": 3.67, "end": 4.521},
-  {"kind": "target", "sentence": 1, "start": 5.613, "end": 6.676},
-  {"kind": "en", "sentence": 1, "start": 7.392, "end": 8.121},
-  {"kind": "target", "sentence": 2, "start": 9.176, "end": 10.063},
-  {"kind": "en", "sentence": 2, "start": 10.739, "end": 12.221},
-  {"kind": "target", "sentence": 3, "start": 13.364, "end": 14.568},
-  {"kind": "en", "sentence": 3, "start": 15.318, "end": 16.252},
-  {"kind": "target", "sentence": 4, "start": 17.317, "end": 18.228},
-  {"kind": "en", "sentence": 4, "start": 18.961, "end": 19.602},
-  {"kind": "target", "sentence": 5, "start": 20.624, "end": 21.085},
-  {"kind": "en", "sentence": 5, "start": 21.906, "end": 22.295}
+  {"kind": "head", "start": 0.024, "end": 0.615, "text": "를"},
+  {"kind": "target", "sentence": 0, "start": 2.231, "end": 2.989, "text": "어디를 가?"},
+  {"kind": "en", "sentence": 0, "start": 3.67, "end": 4.521, "text": "Where are you going?"},
+  {"kind": "target", "sentence": 1, "start": 5.613, "end": 6.676, "text": "너는 뭐를 해?"},
+  {"kind": "en", "sentence": 1, "start": 7.392, "end": 8.121, "text": "What are you doing?"},
+  {"kind": "target", "sentence": 2, "start": 9.176, "end": 10.063, "text": "제주를 왜 가?"},
+  {"kind": "en", "sentence": 2, "start": 10.739, "end": 12.221, "text": "Why are you going to Jeju?"},
+  {"kind": "target", "sentence": 3, "start": 13.364, "end": 14.568, "text": "엄마는 뭐를 해?"},
+  {"kind": "en", "sentence": 3, "start": 15.318, "end": 16.252, "text": "What's Mom doing?"},
+  {"kind": "target", "sentence": 4, "start": 17.317, "end": 18.228, "text": "우리 어디를 가?"},
+  {"kind": "en", "sentence": 4, "start": 18.961, "end": 19.602, "text": "Where are we going?"},
+  {"kind": "target", "sentence": 5, "start": 20.624, "end": 21.085, "text": "나를?"},
+  {"kind": "en", "sentence": 5, "start": 21.906, "end": 22.295, "text": "Me? (you mean me?)"}
  ]
 }

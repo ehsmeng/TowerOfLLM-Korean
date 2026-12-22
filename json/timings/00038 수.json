@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 38,
  "audio": "00038 수.mp3",
@@ -7,12 +7,12 @@
  "duration": 14.956,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.45},
-  {"kind": "target", "sentence": 0, "start": 2.131, "end": 3.205},
-  {"kind": "en", "sentence": 0, "start": 3.917, "end": 4.697},
-  {"kind": "target", "sentence": 1, "start": 5.829, "end": 6.904},
-  {"kind": "en", "sentence": 1, "start": 7.484, "end": 8.393},
-  {"kind": "target", "sentence": 2, "start": 9.668, "end": 11.335},
-  {"kind": "en", "sentence": 2, "start": 12.133, "end": 13.994}
+  {"kind": "head", "start": 0.0, "end": 0.45, "text": "수"},
+  {"kind": "target", "sentence": 0, "start": 2.131, "end": 3.205, "text": "나도 할 수 있어."},
+  {"kind": "en", "sentence": 0, "start": 3.917, "end": 4.697, "text": "I can do it too."},
+  {"kind": "target", "sentence": 1, "start": 5.829, "end": 6.904, "text": "저는 할 수 없어요."},
+  {"kind": "en", "sentence": 1, "start": 7.484, "end": 8.393, "text": "I can't do it."},
+  {"kind": "target", "sentence": 2, "start": 9.668, "end": 11.335, "text": "오늘은 사람 수가 너무 많아."},
+  {"kind": "en", "sentence": 2, "start": 12.133, "end": 13.994, "text": "The number of people is way too high today."}
  ]
 }

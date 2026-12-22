@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 99,
  "audio": "00099 너무.mp3",
@@ -7,20 +7,20 @@
  "duration": 30.061,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.624},
-  {"kind": "target", "sentence": 0, "start": 2.247, "end": 3.091},
-  {"kind": "en", "sentence": 0, "start": 3.657, "end": 4.173},
-  {"kind": "target", "sentence": 1, "start": 5.406, "end": 6.523},
-  {"kind": "en", "sentence": 1, "start": 7.217, "end": 8.519},
-  {"kind": "target", "sentence": 2, "start": 9.588, "end": 10.842},
-  {"kind": "en", "sentence": 2, "start": 11.445, "end": 12.745},
-  {"kind": "target", "sentence": 3, "start": 13.88, "end": 15.018},
-  {"kind": "en", "sentence": 3, "start": 15.629, "end": 16.686},
-  {"kind": "target", "sentence": 4, "start": 17.824, "end": 18.808},
-  {"kind": "en", "sentence": 4, "start": 19.423, "end": 20.143},
-  {"kind": "target", "sentence": 5, "start": 21.274, "end": 22.543},
-  {"kind": "en", "sentence": 5, "start": 23.139, "end": 24.484},
-  {"kind": "target", "sentence": 6, "start": 25.65, "end": 27.366},
-  {"kind": "en", "sentence": 6, "start": 27.92, "end": 28.977}
+  {"kind": "head", "start": 0.0, "end": 0.624, "text": "너무"},
+  {"kind": "target", "sentence": 0, "start": 2.247, "end": 3.091, "text": "너무 좋아!"},
+  {"kind": "en", "sentence": 0, "start": 3.657, "end": 4.173, "text": "I love it!"},
+  {"kind": "target", "sentence": 1, "start": 5.406, "end": 6.523, "text": "시간이 너무 없어."},
+  {"kind": "en", "sentence": 1, "start": 7.217, "end": 8.519, "text": "There's way too little time."},
+  {"kind": "target", "sentence": 2, "start": 9.588, "end": 10.842, "text": "우리 집이 너무 좋아."},
+  {"kind": "en", "sentence": 2, "start": 11.445, "end": 12.745, "text": "I really love our house."},
+  {"kind": "target", "sentence": 3, "start": 13.88, "end": 15.018, "text": "지수가 너무 좋아."},
+  {"kind": "en", "sentence": 3, "start": 15.629, "end": 16.686, "text": "I really like Jisu."},
+  {"kind": "target", "sentence": 4, "start": 17.824, "end": 18.808, "text": "여기 너무 좋아."},
+  {"kind": "en", "sentence": 4, "start": 19.423, "end": 20.143, "text": "I love it here."},
+  {"kind": "target", "sentence": 5, "start": 21.274, "end": 22.543, "text": "친구들이 너무 좋아."},
+  {"kind": "en", "sentence": 5, "start": 23.139, "end": 24.484, "text": "I love my friends so much."},
+  {"kind": "target", "sentence": 6, "start": 25.65, "end": 27.366, "text": "그 사람은 말이 너무 없어."},
+  {"kind": "en", "sentence": 6, "start": 27.92, "end": 28.977, "text": "He's way too quiet."}
  ]
 }

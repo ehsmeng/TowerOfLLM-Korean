@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 9,
  "audio": "00009 우리.mp3",
@@ -7,20 +7,20 @@
  "duration": 27.013,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.557},
-  {"kind": "target", "sentence": 0, "start": 2.17, "end": 3.358},
-  {"kind": "en", "sentence": 0, "start": 3.907, "end": 4.635},
-  {"kind": "target", "sentence": 1, "start": 5.707, "end": 6.37},
-  {"kind": "en", "sentence": 1, "start": 7.017, "end": 7.567},
-  {"kind": "target", "sentence": 2, "start": 8.634, "end": 9.976},
-  {"kind": "en", "sentence": 2, "start": 10.653, "end": 11.44},
-  {"kind": "target", "sentence": 3, "start": 12.587, "end": 13.454},
-  {"kind": "en", "sentence": 3, "start": 14.099, "end": 14.89},
-  {"kind": "target", "sentence": 4, "start": 15.902, "end": 16.835},
-  {"kind": "en", "sentence": 4, "start": 17.553, "end": 18.361},
-  {"kind": "target", "sentence": 5, "start": 19.483, "end": 20.425},
-  {"kind": "en", "sentence": 5, "start": 21.051, "end": 21.927},
-  {"kind": "target", "sentence": 6, "start": 23.073, "end": 24.417},
-  {"kind": "en", "sentence": 6, "start": 25.094, "end": 25.947}
+  {"kind": "head", "start": 0.0, "end": 0.557, "text": "우리"},
+  {"kind": "target", "sentence": 0, "start": 2.17, "end": 3.358, "text": "우리 여기 있어!"},
+  {"kind": "en", "sentence": 0, "start": 3.907, "end": 4.635, "text": "We're here!"},
+  {"kind": "target", "sentence": 1, "start": 5.707, "end": 6.37, "text": "우리야."},
+  {"kind": "en", "sentence": 1, "start": 7.017, "end": 7.567, "text": "It's us."},
+  {"kind": "target", "sentence": 2, "start": 8.634, "end": 9.976, "text": "우리 왜 여기 있어?"},
+  {"kind": "en", "sentence": 2, "start": 10.653, "end": 11.44, "text": "Why are we here?"},
+  {"kind": "target", "sentence": 3, "start": 12.587, "end": 13.454, "text": "우리 뭐 있어?"},
+  {"kind": "en", "sentence": 3, "start": 14.099, "end": 14.89, "text": "What do we have?"},
+  {"kind": "target", "sentence": 4, "start": 15.902, "end": 16.835, "text": "우리 여기에 있어."},
+  {"kind": "en", "sentence": 4, "start": 17.553, "end": 18.361, "text": "We're in here."},
+  {"kind": "target", "sentence": 5, "start": 19.483, "end": 20.425, "text": "우리 민수야."},
+  {"kind": "en", "sentence": 5, "start": 21.051, "end": 21.927, "text": "This is my Minsu."},
+  {"kind": "target", "sentence": 6, "start": 23.073, "end": 24.417, "text": "우리 유나 여기 있어?"},
+  {"kind": "en", "sentence": 6, "start": 25.094, "end": 25.947, "text": "Is my Yuna here?"}
  ]
 }

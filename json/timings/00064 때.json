@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 64,
  "audio": "00064 때.mp3",
@@ -7,20 +7,20 @@
  "duration": 35.07,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.382},
-  {"kind": "target", "sentence": 0, "start": 2.021, "end": 3.84},
-  {"kind": "en", "sentence": 0, "start": 4.427, "end": 5.809},
-  {"kind": "target", "sentence": 1, "start": 6.889, "end": 8.92},
-  {"kind": "en", "sentence": 1, "start": 9.574, "end": 11.371},
-  {"kind": "target", "sentence": 2, "start": 12.518, "end": 14.851},
-  {"kind": "en", "sentence": 2, "start": 15.489, "end": 16.932},
-  {"kind": "target", "sentence": 3, "start": 18.045, "end": 19.274},
-  {"kind": "en", "sentence": 3, "start": 19.892, "end": 21.246},
-  {"kind": "target", "sentence": 4, "start": 22.446, "end": 23.503},
-  {"kind": "en", "sentence": 4, "start": 24.227, "end": 25.556},
-  {"kind": "target", "sentence": 5, "start": 26.67, "end": 27.686},
-  {"kind": "en", "sentence": 5, "start": 28.37, "end": 29.826},
-  {"kind": "target", "sentence": 6, "start": 30.956, "end": 32.317},
-  {"kind": "en", "sentence": 6, "start": 32.969, "end": 34.006}
+  {"kind": "head", "start": 0.0, "end": 0.382, "text": "때"},
+  {"kind": "target", "sentence": 0, "start": 2.021, "end": 3.84, "text": "민수는 일을 할 때 말이 없어."},
+  {"kind": "en", "sentence": 0, "start": 4.427, "end": 5.809, "text": "Minsu doesn't talk when he's working."},
+  {"kind": "target", "sentence": 1, "start": 6.889, "end": 8.92, "text": "엄마는 일을 할 때 집에 없어."},
+  {"kind": "en", "sentence": 1, "start": 9.574, "end": 11.371, "text": "When Mom is working, she isn't home."},
+  {"kind": "target", "sentence": 2, "start": 12.518, "end": 14.851, "text": "제가 일을 할 때 엄마는 집에 있어요."},
+  {"kind": "en", "sentence": 2, "start": 15.489, "end": 16.932, "text": "When I'm working, Mom is at home."},
+  {"kind": "target", "sentence": 3, "start": 18.045, "end": 19.274, "text": "난 잘 때가 좋아."},
+  {"kind": "en", "sentence": 3, "start": 19.892, "end": 21.246, "text": "Bedtime is my favorite time."},
+  {"kind": "target", "sentence": 4, "start": 22.446, "end": 23.503, "text": "다 때가 있어."},
+  {"kind": "en", "sentence": 4, "start": 24.227, "end": 25.556, "text": "There's a time for everything."},
+  {"kind": "target", "sentence": 5, "start": 26.67, "end": 27.686, "text": "나도 할 때는 해."},
+  {"kind": "en", "sentence": 5, "start": 28.37, "end": 29.826, "text": "I get things done when it counts."},
+  {"kind": "target", "sentence": 6, "start": 30.956, "end": 32.317, "text": "오늘은 때가 좀 안 좋아."},
+  {"kind": "en", "sentence": 6, "start": 32.969, "end": 34.006, "text": "Today's not a great time."}
  ]
 }

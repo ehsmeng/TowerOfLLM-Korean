@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 112,
  "audio": "00112 년.mp3",
@@ -7,20 +7,20 @@
  "duration": 30.375,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.032, "end": 0.526},
-  {"kind": "target", "sentence": 0, "start": 2.265, "end": 3.441},
-  {"kind": "en", "sentence": 0, "start": 4.014, "end": 4.927},
-  {"kind": "target", "sentence": 1, "start": 6.02, "end": 7.268},
-  {"kind": "en", "sentence": 1, "start": 8.016, "end": 8.929},
-  {"kind": "target", "sentence": 2, "start": 10.029, "end": 11.051},
-  {"kind": "en", "sentence": 2, "start": 11.741, "end": 12.7},
-  {"kind": "target", "sentence": 3, "start": 13.768, "end": 14.871},
-  {"kind": "en", "sentence": 3, "start": 15.61, "end": 16.763},
-  {"kind": "target", "sentence": 4, "start": 17.843, "end": 18.963},
-  {"kind": "en", "sentence": 4, "start": 19.586, "end": 21.3},
-  {"kind": "target", "sentence": 5, "start": 22.351, "end": 23.545},
-  {"kind": "en", "sentence": 5, "start": 24.248, "end": 25.38},
-  {"kind": "target", "sentence": 6, "start": 26.454, "end": 27.574},
-  {"kind": "en", "sentence": 6, "start": 28.276, "end": 29.311}
+  {"kind": "head", "start": 0.032, "end": 0.526, "text": "년"},
+  {"kind": "target", "sentence": 0, "start": 2.265, "end": 3.441, "text": "일 년 전이에요."},
+  {"kind": "en", "sentence": 0, "start": 4.014, "end": 4.927, "text": "It was a year ago."},
+  {"kind": "target", "sentence": 1, "start": 6.02, "end": 7.268, "text": "일 년 전 일이야."},
+  {"kind": "en", "sentence": 1, "start": 8.016, "end": 8.929, "text": "That happened a year ago."},
+  {"kind": "target", "sentence": 2, "start": 10.029, "end": 11.051, "text": "일 년에 한 번 와."},
+  {"kind": "en", "sentence": 2, "start": 11.741, "end": 12.7, "text": "He comes once a year."},
+  {"kind": "target", "sentence": 3, "start": 13.768, "end": 14.871, "text": "일 년에 한 번 해요."},
+  {"kind": "en", "sentence": 3, "start": 15.61, "end": 16.763, "text": "We do it once a year."},
+  {"kind": "target", "sentence": 4, "start": 17.843, "end": 18.963, "text": "일 년만 더 할 거야."},
+  {"kind": "en", "sentence": 4, "start": 19.586, "end": 21.3, "text": "I'm going to do it for just one more year."},
+  {"kind": "target", "sentence": 5, "start": 22.351, "end": 23.545, "text": "일 년 전에 한 말이야."},
+  {"kind": "en", "sentence": 5, "start": 24.248, "end": 25.38, "text": "That's what I said a year ago."},
+  {"kind": "target", "sentence": 6, "start": 26.454, "end": 27.574, "text": "일 년이 다 돼 가."},
+  {"kind": "en", "sentence": 6, "start": 28.276, "end": 29.311, "text": "It's been almost a year."}
  ]
 }

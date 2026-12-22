@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 22,
  "audio": "00022 은.mp3",
@@ -7,20 +7,20 @@
  "duration": 30.239,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.464},
-  {"kind": "target", "sentence": 0, "start": 2.021, "end": 3.53},
-  {"kind": "en", "sentence": 0, "start": 4.25, "end": 5.442},
-  {"kind": "target", "sentence": 1, "start": 6.578, "end": 7.693},
-  {"kind": "en", "sentence": 1, "start": 8.366, "end": 9.408},
-  {"kind": "target", "sentence": 2, "start": 10.519, "end": 11.858},
-  {"kind": "en", "sentence": 2, "start": 12.52, "end": 13.531},
-  {"kind": "target", "sentence": 3, "start": 14.718, "end": 16.062},
-  {"kind": "en", "sentence": 3, "start": 16.788, "end": 17.547},
-  {"kind": "target", "sentence": 4, "start": 18.735, "end": 19.487},
-  {"kind": "en", "sentence": 4, "start": 20.084, "end": 21.044},
-  {"kind": "target", "sentence": 5, "start": 22.064, "end": 23.283},
-  {"kind": "en", "sentence": 5, "start": 23.91, "end": 25.161},
-  {"kind": "target", "sentence": 6, "start": 26.184, "end": 27.382},
-  {"kind": "en", "sentence": 6, "start": 27.982, "end": 29.173}
+  {"kind": "head", "start": 0.0, "end": 0.464, "text": "은"},
+  {"kind": "target", "sentence": 0, "start": 2.021, "end": 3.53, "text": "그 사람은 왜 여기 있어?"},
+  {"kind": "en", "sentence": 0, "start": 4.25, "end": 5.442, "text": "Why is that person here?"},
+  {"kind": "target", "sentence": 1, "start": 6.578, "end": 7.693, "text": "그 사람은 안 가."},
+  {"kind": "en", "sentence": 1, "start": 8.366, "end": 9.408, "text": "That person isn't going."},
+  {"kind": "target", "sentence": 2, "start": 10.519, "end": 11.858, "text": "이 사람은 지수예요."},
+  {"kind": "en", "sentence": 2, "start": 12.52, "end": 13.531, "text": "This is Jisu."},
+  {"kind": "target", "sentence": 3, "start": 14.718, "end": 16.062, "text": "저 사람은 유나예요."},
+  {"kind": "en", "sentence": 3, "start": 16.788, "end": 17.547, "text": "That's Yuna over there."},
+  {"kind": "target", "sentence": 4, "start": 18.735, "end": 19.487, "text": "부산은?"},
+  {"kind": "en", "sentence": 4, "start": 20.084, "end": 21.044, "text": "What about Busan?"},
+  {"kind": "target", "sentence": 5, "start": 22.064, "end": 23.283, "text": "그 사람은 서울이에요."},
+  {"kind": "en", "sentence": 5, "start": 23.91, "end": 25.161, "text": "That person is in Seoul."},
+  {"kind": "target", "sentence": 6, "start": 26.184, "end": 27.382, "text": "인천은 안 가."},
+  {"kind": "en", "sentence": 6, "start": 27.982, "end": 29.173, "text": "I'm not going to Incheon."}
  ]
 }

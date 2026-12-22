@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "ko",
  "order": 37,
  "audio": "00037 의.mp3",
@@ -7,18 +7,18 @@
  "duration": 27.773,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.502},
-  {"kind": "target", "sentence": 0, "start": 2.162, "end": 3.608},
-  {"kind": "en", "sentence": 0, "start": 4.249, "end": 5.718},
-  {"kind": "target", "sentence": 1, "start": 6.686, "end": 8.352},
-  {"kind": "en", "sentence": 1, "start": 9.002, "end": 10.324},
-  {"kind": "target", "sentence": 2, "start": 11.499, "end": 12.605},
-  {"kind": "en", "sentence": 2, "start": 13.322, "end": 14.167},
-  {"kind": "target", "sentence": 3, "start": 15.348, "end": 16.735},
-  {"kind": "en", "sentence": 3, "start": 17.298, "end": 18.171},
-  {"kind": "target", "sentence": 4, "start": 19.226, "end": 20.787},
-  {"kind": "en", "sentence": 4, "start": 21.338, "end": 22.613},
-  {"kind": "target", "sentence": 5, "start": 23.751, "end": 24.936},
-  {"kind": "en", "sentence": 5, "start": 25.616, "end": 26.726}
+  {"kind": "head", "start": 0.0, "end": 0.502, "text": "의"},
+  {"kind": "target", "sentence": 0, "start": 2.162, "end": 3.608, "text": "그 사람의 집이 어디예요?"},
+  {"kind": "en", "sentence": 0, "start": 4.249, "end": 5.718, "text": "Where is that person's house?"},
+  {"kind": "target", "sentence": 1, "start": 6.686, "end": 8.352, "text": "민수의 집은 부산에 있어요."},
+  {"kind": "en", "sentence": 1, "start": 9.002, "end": 10.324, "text": "Minsu's house is in Busan."},
+  {"kind": "target", "sentence": 2, "start": 11.499, "end": 12.605, "text": "유나의 엄마예요."},
+  {"kind": "en", "sentence": 2, "start": 13.322, "end": 14.167, "text": "This is Yuna's mom."},
+  {"kind": "target", "sentence": 3, "start": 15.348, "end": 16.735, "text": "우리 엄마의 집이에요."},
+  {"kind": "en", "sentence": 3, "start": 17.298, "end": 18.171, "text": "It's my mom's house."},
+  {"kind": "target", "sentence": 4, "start": 19.226, "end": 20.787, "text": "이 집은 준호의 집이야."},
+  {"kind": "en", "sentence": 4, "start": 21.338, "end": 22.613, "text": "This house is Junho's."},
+  {"kind": "target", "sentence": 5, "start": 23.751, "end": 24.936, "text": "현우의 집은 어디야?"},
+  {"kind": "en", "sentence": 5, "start": 25.616, "end": 26.726, "text": "Where's Hyunwoo's house?"}
  ]
 }
