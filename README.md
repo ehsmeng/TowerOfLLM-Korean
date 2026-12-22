@@ -89,8 +89,11 @@ issues on the [hub repo](https://github.com/ehsmeng/TowerOfLLM/issues).
   [OPUS](https://opus.nlpl.eu), made from subtitles on
   [OpenSubtitles.org](http://www.opensubtitles.org/). See P. Lison and
   J. Tiedemann, 2016, *OpenSubtitles2016: Extracting Large Parallel Corpora
-  from Movie and TV Subtitles*, LREC 2016. Only word counts were used: no
-  subtitle text is in this repo, and every course sentence is newly written.
+  from Movie and TV Subtitles*, LREC 2016. Only word counts were used;
+  no subtitle files are in this repo.
+  The course sentences were written by an LLM (Claude). Some, especially short
+  ones, may coincide with sentences that already exist, in
+  subtitles or elsewhere.
 - **Word splitting** used [Kiwi](https://github.com/bab2min/kiwipiepy)
   (Apache License 2.0).
 - **Audio voice:** synthetic speech made with Chatterbox Multilingual; the
