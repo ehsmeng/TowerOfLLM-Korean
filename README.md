@@ -1,8 +1,5 @@
 # TowerOfLLM — Korean
 
-This is an experiment by Marcus Engene to solve his own problem: learning
-languages efficiently.
-
 The most common Korean word forms, taught one at a time in frequency order,
 each with short example sentences, English translations, grammar notes and an
 audio file. Every sentence uses only words you have already met (an "n+1"
